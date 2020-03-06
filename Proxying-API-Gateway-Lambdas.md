@@ -19,4 +19,5 @@ As with all AJAX calls made by the client, we proxy services (see [wiki/Server-s
 
   \* Yes indeed there is a DEV Stack for the lambda, which is available in riff-raff as of [guardian/prism/pull/75](https://github.com/guardian/prism/pull/75)
 
-We do it this way so that the lambdas can be simpler (in that they don't need to understand cookies, connect to IDAPI or understand [`test-user`s](/guardian/support-frontend/wiki/Test-users)) and we just invoke the correct instance of the lambda. It also means the lambdas can remain able to understand other ways to identify contacts (such as `x-salesforce-contact-id` header - which is used when Salesforce makes callouts to these Lambdas).
+We do it this way so that the lambdas can be simpler (in that they don't need to understand cookies, connect to IDAPI or understand [`test-user`s](/guardian/support-frontend/wiki/Test-users) - because manage-frontend has already done all that stuff) - so we just invoke the correct instance of the lambda. 
+It also means the lambdas can remain able to understand other ways to identify contacts (such as `x-salesforce-contact-id` header - which is used when Salesforce makes callouts to these Lambdas).
