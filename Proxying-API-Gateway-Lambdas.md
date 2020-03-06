@@ -4,7 +4,7 @@
 - [`delivery-records-api`](https://github.com/guardian/support-service-lambdas/tree/master/handlers/delivery-records-api)
 - [`cancellation-sf-cases-api`](https://github.com/guardian/support-service-lambdas/tree/master/handlers/cancellation-sf-cases-api)
 
-In summary, it uses `CloudFormation` and `APIGateway` clients of the `aws-sdk` to _'discover'_ the API gateway hostnames and API keys by name, rather than having to maintain that config in S3 or ParameterStore (see https://github.com/guardian/manage-frontend/pull/351).
+Following [guardian/manage-frontend/pull/351](https://github.com/guardian/manage-frontend/pull/351) In summary, it uses `CloudFormation` and `APIGateway` clients of the `aws-sdk` to _'discover'_ the API gateway hostnames and API keys by name, rather than having to maintain that config in S3 or ParameterStore.
 
 As with all AJAX calls made by the client, we proxy services (see [wiki/Server-side-Proxying](https://github.com/guardian/manage-frontend/wiki/Server-side-Proxying) for general rationale), and in this case...
 * using the retrieved hostname and API keys (see above)
