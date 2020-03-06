@@ -4,9 +4,9 @@
 - [`delivery-records-api`](https://github.com/guardian/support-service-lambdas/tree/master/handlers/delivery-records-api)
 - [`cancellation-sf-cases-api`](https://github.com/guardian/support-service-lambdas/tree/master/handlers/cancellation-sf-cases-api)
 
-Following [guardian/manage-frontend/pull/351](https://github.com/guardian/manage-frontend/pull/351) In summary, it uses `CloudFormation` and `APIGateway` clients of the `aws-sdk` to _'discover'_ the API gateway hostnames and API keys by name, rather than having to maintain that config in S3 or ParameterStore.
+Following [guardian/manage-frontend/pull/351](https://github.com/guardian/manage-frontend/pull/351) In summary, it uses `CloudFormation` and `APIGateway` clients of the `aws-sdk` to _'discover'_ the API gateway hostnames and API keys by name, rather than having to maintain that [config in S3 or ParameterStore](/guardian/manage-frontend/wiki/Config).
 
-As with all AJAX calls made by the client, we proxy services (see [wiki/Server-side-Proxying](https://github.com/guardian/manage-frontend/wiki/Server-side-Proxying) for general rationale), and in this case...
+As with all AJAX calls made by the client, we proxy services (see [wiki/Server-side-Proxying](/guardian/manage-frontend/wiki/Server-side-Proxying) for general rationale), and in this case...
 * using the retrieved hostname and API keys (see above)
 * adds the `x-identity-id` header using the value which came from IDAPI (see [wiki/IDAPI-Integration](https://github.com/guardian/manage-frontend/wiki/IDAPI-Integration))
 * selects the right STAGE instance of the API Gateway Lambda, based on whether the user is a [`test-user`](/guardian/support-frontend/wiki/Test-users)
