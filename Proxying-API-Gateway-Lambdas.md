@@ -13,8 +13,8 @@ As with all AJAX calls made by the client, we proxy services (see [wiki/Server-s
 
   | Stage of `manage-frontend` | normal mode | test user mode |
   | --- | --- | --- |
-  | DEV (local machine) | DEV Lambda* (DEV SF/Zuora) | CODE Lambda (UAT SF/Zuora) |
-  | CODE | DEV Lambda* (DEV SF/Zuora) | CODE Lambda (UAT SF/Zuora) |
-  | PROD | PROD Lambda (DEV SF/Zuora) | CODE Lambda (UAT SF/Zuora) |
+  | DEV (local machine) | DEV Lambda*<br>(DEV SF/Zuora) | CODE Lambda<br>(UAT SF/Zuora) |
+  | CODE | DEV Lambda*<br>(DEV SF/Zuora) | CODE Lambda<br>(UAT SF/Zuora) |
+  | PROD | PROD Lambda<br>(DEV SF/Zuora) | CODE Lambda<br>(UAT SF/Zuora) |
 
-  \* Yes indeed there is a DEV Stack for the lambda, which is avaiable in riff-raff as of [guardian/prism/pull/75](https://github.com/guardian/prism/pull/75)
+  \* Yes indeed there is a DEV Stack for the lambda, which is available in riff-raff as of [guardian/prism/pull/75](https://github.com/guardian/prism/pull/75)
