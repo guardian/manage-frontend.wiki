@@ -10,3 +10,11 @@ As with all AJAX calls made by the client, we proxy services (see [wiki/Server-s
 * using the retrieved hostname and API keys (see above)
 * adds the `x-identity-id` header using the value which came from IDAPI (see [wiki/IDAPI-Integration](https://github.com/guardian/manage-frontend/wiki/IDAPI-Integration))
 * selects the right STAGE instance of the API Gateway Lambda, based on whether the user is a [`test-user`](/guardian/support-frontend/wiki/Test-users)
+
+  | Stage of `manage-frontend` | normal mode | test user mode |
+  | --- | --- | --- |
+  | DEV (local machine) | DEV Lambda* (SF Dev) | CODE Lambda (SF UAT) |
+  | CODE | DEV Lambda* (SF Dev) | CODE Lambda (SF UAT) |
+  | PROD | PROD Lambda (SF Dev) | CODE Lambda (SF UAT) |
+
+  \* Yes indeed there is a DEV Stack for the lambda, which is avaiable in riff-raff as of [guardian/prism/pull/75](https://github.com/guardian/prism/pull/75)
