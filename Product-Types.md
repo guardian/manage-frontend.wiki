@@ -1,6 +1,6 @@
 One of the core themes in manage-frontend is that all the things that are different between our vast array of products, such as how they're displayed, what names they have and what user flows exist for each are **controlled in ONE PLACE - [/app/shared/productTypes.tsx](https://github.com/guardian/manage-frontend/blob/master/app/shared/productTypes.tsx)**
 
-IF YOU WANT TO ADD A FEATURE WHICH HAS DIFFERENCES PER PRODUCT THEN THOSE DIFFERENCES SHOULD BE CODIFIED IN [/app/shared/productTypes.tsx](https://github.com/guardian/manage-frontend/blob/master/app/shared/productTypes.tsx).
+**IF YOU WANT TO ADD A FEATURE WHICH HAS DIFFERENCES PER PRODUCT THEN THOSE DIFFERENCES SHOULD BE CODIFIED IN [/app/shared/productTypes.tsx](https://github.com/guardian/manage-frontend/blob/master/app/shared/productTypes.tsx).**
 
 You will notice quite a number of `export`s in this file, but the two most important ones are...
 
@@ -14,6 +14,8 @@ This is the main list of specific product types, currently...
 - `digitalvoucher`
 - `guardianweekly`
 - `digipack`
+
+... each of which conforms to the TS type `ProductType` which has a number of mandatory fields (e.g. `productTitle`, `urlPart` etc.) plus some optional fields (such as `cancellation: CancellationFlowProperties` for example, which is an object which codifies the per-product differences within the cancellation flow, and its presence at all determines if there is an online cancellation flow for that product type).
 
 ### `GROUPED_PRODUCT_TYPES` map
 We have three top level categories of product...
