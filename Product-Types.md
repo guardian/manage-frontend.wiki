@@ -15,4 +15,4 @@ We have three top level categories of product...
 
 These `GroupedProductType`s are used to specify functionality that is common to all the specific product types beneath it and the TS type has a few extra properties beyond a regular `ProductType` most notably the `mapGroupedToSpecific: (productDetail: ProductDetail) => ProductType` property which lets us work out the specific product type from a [`ProductDetail`](https://github.com/guardian/manage-frontend/wiki/Product-Detail).
 
-The entries of `GROUPED_PRODUCT_TYPES` is also mapped to the sections we see on the ['Account overview' page](https://github.com/guardian/manage-frontend/blob/master/app/client/components/accountoverview/accountOverview.tsx).
+The entries in `GROUPED_PRODUCT_TYPES` is also mapped to the sections we see on the ['Account overview' page](https://github.com/guardian/manage-frontend/blob/master/app/client/components/accountoverview/accountOverview.tsx).
