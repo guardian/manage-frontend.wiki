@@ -1,4 +1,7 @@
 [Navigating this codebase](https://github.com/guardian/manage-frontend/wiki/Navigating-this-codebase)
+[HOW TOs](https://github.com/guardian/manage-frontend/wiki/HOW-TOs)
+
+
 ### Shared
 * [Product Types](https://github.com/guardian/manage-frontend/wiki/Product-Types)
 * [Product Detail](https://github.com/guardian/manage-frontend/wiki/Product-Detail)
