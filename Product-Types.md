@@ -10,4 +10,5 @@ We have three top level categories of product...
 * `membership`
 * `contributions`
 * `subscriptions`
-given a [`ProductDetail`](https://github.com/guardian/manage-frontend/wiki/Product-Detail) from `members-data-api` we can convert to a `GroupedProductType` using the `mmaCategory` (see [members-data-api#429](https://github.com/guardian/members-data-api/pull/429)).
+
+...which given a [`ProductDetail`](https://github.com/guardian/manage-frontend/wiki/Product-Detail) from `members-data-api` we can convert to a `GroupedProductType` using the `mmaCategory` (see [members-data-api#429](https://github.com/guardian/members-data-api/pull/429)).
