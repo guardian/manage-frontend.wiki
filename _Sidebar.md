@@ -5,3 +5,4 @@
 * [Caching](https://github.com/guardian/manage-frontend/wiki/Caching)
 * [Proxying](/guardian/manage-frontend/wiki/Server-side-Proxying)
   * [API Gateway Lambdas](/guardian/manage-frontend/wiki/Proxying-API-Gateway-Lambdas)
+  * [members-data-api](/guardian/manage-frontend/wiki/Proxying-members-data-api)
