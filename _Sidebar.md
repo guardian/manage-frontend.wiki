@@ -1,5 +1,8 @@
 [Navigating this codebase](https://github.com/guardian/manage-frontend/wiki/Navigating-this-codebase)
 
+### Client-side
+* [Product Types](https://github.com/guardian/manage-frontend/wiki/Product-Types)
+
 ### Server-side
 * [Overview](/guardian/manage-frontend/wiki/Server-side)
 * [IDAPI Integration](/guardian/manage-frontend/wiki/IDAPI-Integration)
