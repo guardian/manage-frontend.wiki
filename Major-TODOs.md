@@ -1,0 +1,3 @@
+Beyond the [TODOs in the code](https://github.com/guardian/manage-frontend/search?q=TODO) there are some grander TODOs that ought to be done with some notes on each about rationale and some ideas for implementation...
+
+TODO
