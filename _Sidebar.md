@@ -1,4 +1,6 @@
-#### Server-side
+[Navigating this codebase](https://github.com/guardian/manage-frontend/wiki/Navigating-this-codebase)
+
+### Server-side
 * [Overview](/guardian/manage-frontend/wiki/Server-side)
 * [IDAPI Integration](/guardian/manage-frontend/wiki/IDAPI-Integration)
 * [Config](https://github.com/guardian/manage-frontend/wiki/Config)
