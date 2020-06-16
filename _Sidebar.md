@@ -1,6 +1,7 @@
 [Navigating this codebase](https://github.com/guardian/manage-frontend/wiki/Navigating-this-codebase)
 ### Shared
 * [Product Types](https://github.com/guardian/manage-frontend/wiki/Product-Types)
+* [Product Detail](https://github.com/guardian/manage-frontend/wiki/Product-Detail)
 
 ### Client-side
 
