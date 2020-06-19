@@ -4,7 +4,7 @@
 
 [Major TODOs](https://github.com/guardian/manage-frontend/wiki/Major-TODOs)
 
-### Shared
+### Core/Shared
 * [Product Types](https://github.com/guardian/manage-frontend/wiki/Product-Types)
 * [Product Detail](https://github.com/guardian/manage-frontend/wiki/Product-Detail)
 
