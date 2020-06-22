@@ -10,7 +10,7 @@
 
 ### Client-side
 * [Overview](/guardian/manage-frontend/wiki/Client-side)
-* [Client side routing](/guardian/manage-frontend/wiki/Client-side-routing)
+* [Client-side routing](/guardian/manage-frontend/wiki/Client-side-routing)
 * [Sentry](/guardian/manage-frontend/wiki/Client-side-Sentry)
 * [Account Overview](/guardian/manage-frontend/wiki/Account-Overview)
 * ['Flows'](/guardian/manage-frontend/wiki/Client-side-'Flows')
@@ -24,8 +24,8 @@
 ### Server-side
 * [Overview](/guardian/manage-frontend/wiki/Server-side)
 * [AWS Infrastructure](/guardian/manage-frontend/wiki/AWS-infrastructure)
-* [Server side routing](/guardian/manage-frontend/wiki/Server-side-routing)
-* [Server side rendering](/guardian/manage-frontend/wiki/Server-side-rendering)
+* [Server-side routing](/guardian/manage-frontend/wiki/Server-side-routing)
+* [Server-side rendering](/guardian/manage-frontend/wiki/Server-side-rendering)
 * [Sentry](/guardian/manage-frontend/wiki/Server-side-Sentry)
 * [Logging & Metrics](/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics)
 * [Identity Integration](/guardian/manage-frontend/wiki/Identity-Integration)
