@@ -18,7 +18,7 @@
 * [Overview](/guardian/manage-frontend/wiki/Server-side)
 * [Sentry](/guardian/manage-frontend/wiki/Server-side-Sentry)
 * [Logging & Metrics](/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics)
-* [Identity Integration](/guardian/manage-frontend/wiki/IDAPI-Integration)
+* [Identity Integration](/guardian/manage-frontend/wiki/Identity-Integration)
 * [Config](https://github.com/guardian/manage-frontend/wiki/Config)
 * [Caching](https://github.com/guardian/manage-frontend/wiki/Caching)
 * [Proxying](/guardian/manage-frontend/wiki/Server-side-Proxying)
