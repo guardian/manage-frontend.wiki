@@ -10,7 +10,6 @@
 
 ### Client-side
 * [Overview](/guardian/manage-frontend/wiki/Client-side)
-* [Logging & Metrics](/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics)
 * [Sentry](/guardian/manage-frontend/wiki/Client-side-Sentry)
 * ['Flows'](/guardian/manage-frontend/wiki/Client-side-'Flows')
   * [Cancellation Flow](/guardian/manage-frontend/wiki/Cancellation-Flow)
@@ -18,7 +17,8 @@
 ### Server-side
 * [Overview](/guardian/manage-frontend/wiki/Server-side)
 * [Sentry](/guardian/manage-frontend/wiki/Server-side-Sentry)
-* [IDAPI Integration](/guardian/manage-frontend/wiki/IDAPI-Integration)
+* [Logging & Metrics](/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics)
+* [Identity Integration](/guardian/manage-frontend/wiki/IDAPI-Integration)
 * [Config](https://github.com/guardian/manage-frontend/wiki/Config)
 * [Caching](https://github.com/guardian/manage-frontend/wiki/Caching)
 * [Proxying](/guardian/manage-frontend/wiki/Server-side-Proxying)
