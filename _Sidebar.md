@@ -9,7 +9,7 @@
 * [Product Detail](https://github.com/guardian/manage-frontend/wiki/Product-Detail)
 
 ### Client-side
-
+* [Overview](/guardian/manage-frontend/wiki/Client-side)
 * ['Flows'](/guardian/manage-frontend/wiki/Client-side-'Flows')
   * [Cancellation Flow](/guardian/manage-frontend/wiki/Cancellation-Flow)
 
