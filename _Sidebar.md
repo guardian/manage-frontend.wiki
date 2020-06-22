@@ -13,7 +13,7 @@
 * [Sentry](/guardian/manage-frontend/wiki/Client-side-Sentry)
 * [Account Overview](/guardian/manage-frontend/wiki/Account-Overview)
 * ['Flows'](/guardian/manage-frontend/wiki/Client-side-'Flows')
-  * [Delivery Address Flow](/guardian/manage-frontend/wiki/Delivery-Address-Flow)
+  * [Delivery Address Flow](/guardian/manage-frontend/wiki/Delivery-Address-Update-Flow)
   * [Delivery Records/Problems Flow](/guardian/manage-frontend/wiki/Delivery-Records-Problems-Flow)
   * [Holiday Stops Flow](/guardian/manage-frontend/wiki/Holiday-Stops-Flow)
   * [Payment Update Flow](/guardian/manage-frontend/wiki/Payment-Update-Flow)
