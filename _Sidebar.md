@@ -11,7 +11,7 @@
 ### Client-side
 * [Overview](/guardian/manage-frontend/wiki/Client-side)
 * [Client-side routing](/guardian/manage-frontend/wiki/Client-side-routing)
-* [AJAX/`AsyncLoader`](/guardian/manage-frontend/wiki/AJAX)
+* [AJAX/`AsyncLoader`](/guardian/manage-frontend/wiki/AJAX---AsyncLoader)
 * [Cookie Consent Banner](/guardian/manage-frontend/wiki/Cookie-Consent-Banner)
 * [Sentry](/guardian/manage-frontend/wiki/Client-side-Sentry)
 * [Ophan & GA Tracking](/guardian/manage-frontend/wiki/Ophan-&-GA-Tracking)
