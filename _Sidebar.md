@@ -10,6 +10,7 @@
 
 ### Client-side
 * [Overview](/guardian/manage-frontend/wiki/Client-side)
+* [Client side routing](/guardian/manage-frontend/wiki/Client-side-routing)
 * [Sentry](/guardian/manage-frontend/wiki/Client-side-Sentry)
 * [Account Overview](/guardian/manage-frontend/wiki/Account-Overview)
 * ['Flows'](/guardian/manage-frontend/wiki/Client-side-'Flows')
