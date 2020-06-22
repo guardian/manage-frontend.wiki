@@ -11,14 +11,14 @@
 ### Client-side
 * [Overview](/guardian/manage-frontend/wiki/Client-side)
 * [Sentry](/guardian/manage-frontend/wiki/Client-side-Sentry)
-* [Account Overview](https://github.com/guardian/manage-frontend/wiki/Account-Overview)
+* [Account Overview](/guardian/manage-frontend/wiki/Account-Overview)
 * ['Flows'](/guardian/manage-frontend/wiki/Client-side-'Flows')
-  * [Delivery Address Flow](https://github.com/guardian/manage-frontend/wiki/Delivery-Address-Update-Flow)
-  * [Delivery Records/Problems Flow](https://github.com/guardian/manage-frontend/wiki/Delivery-Records-Flow)
-  * [Holiday Stops Flow](https://github.com/guardian/manage-frontend/wiki/Holiday-Stops-Flow)
-  * [Payment Update Flow](https://github.com/guardian/manage-frontend/wiki/Payment-Update-Flow)
+  * [Delivery Address Flow](/guardian/manage-frontend/wiki/Delivery-Records-Problems-Flow)
+  * [Delivery Records/Problems Flow](/guardian/manage-frontend/wiki/Delivery-Records-Flow)
+  * [Holiday Stops Flow](/guardian/manage-frontend/wiki/Holiday-Stops-Flow)
+  * [Payment Update Flow](/guardian/manage-frontend/wiki/Payment-Update-Flow)
   * [Cancellation Flow](/guardian/manage-frontend/wiki/Cancellation-Flow)
-* [Identity Tabs](https://github.com/guardian/manage-frontend/wiki/Identity-Tabs) 
+* [Identity Tabs](/guardian/manage-frontend/wiki/Identity-Tabs) 
 
 ### Server-side
 * [Overview](/guardian/manage-frontend/wiki/Server-side)
