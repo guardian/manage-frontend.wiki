@@ -13,6 +13,7 @@
 * [Sentry](/guardian/manage-frontend/wiki/Client-side-Sentry)
 * [Account Overview](https://github.com/guardian/manage-frontend/wiki/Account-Overview)
 * ['Flows'](/guardian/manage-frontend/wiki/Client-side-'Flows')
+  * [Payment Update Flow](https://github.com/guardian/manage-frontend/wiki/Payment-Update-Flow)
   * [Cancellation Flow](/guardian/manage-frontend/wiki/Cancellation-Flow)
 
 ### Server-side
