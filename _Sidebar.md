@@ -18,7 +18,6 @@
   * [Holiday Stops Flow](https://github.com/guardian/manage-frontend/wiki/Holiday-Stops-Flow)
   * [Payment Update Flow](https://github.com/guardian/manage-frontend/wiki/Payment-Update-Flow)
   * [Cancellation Flow](/guardian/manage-frontend/wiki/Cancellation-Flow)
-
 * [Identity Tabs](https://github.com/guardian/manage-frontend/wiki/Identity-Tabs) 
 
 ### Server-side
