@@ -22,11 +22,14 @@
 
 ### Server-side
 * [Overview](/guardian/manage-frontend/wiki/Server-side)
+* [AWS Infrastructure](/guardian/manage-frontend/wiki/AWS-infrastructure)
+* [Server side routing](/guardian/manage-frontend/wiki/Server-side-routing)
+* [Server side rendering](/guardian/manage-frontend/wiki/Server-side-rendering)
 * [Sentry](/guardian/manage-frontend/wiki/Server-side-Sentry)
 * [Logging & Metrics](/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics)
 * [Identity Integration](/guardian/manage-frontend/wiki/Identity-Integration)
 * [Config](https://github.com/guardian/manage-frontend/wiki/Config)
-* [Caching](https://github.com/guardian/manage-frontend/wiki/Caching)
+* [Fastly & Caching](https://github.com/guardian/manage-frontend/wiki/Fastly-&-Caching)
 * [Proxying](/guardian/manage-frontend/wiki/Server-side-Proxying)
   * [API Gateway Lambdas](/guardian/manage-frontend/wiki/Proxying-API-Gateway-Lambdas)
   * [members-data-api](/guardian/manage-frontend/wiki/Proxying-members-data-api)
