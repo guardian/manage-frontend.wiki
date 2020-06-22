@@ -10,7 +10,7 @@
 
 ### Client-side
 * [Overview](/guardian/manage-frontend/wiki/Client-side)
-* [Client-side Sentry](/guardian/manage-frontend/wiki/Client-side-Sentry)
+* [Sentry](/guardian/manage-frontend/wiki/Client-side-Sentry)
 * ['Flows'](/guardian/manage-frontend/wiki/Client-side-'Flows')
   * [Cancellation Flow](/guardian/manage-frontend/wiki/Cancellation-Flow)
 
