@@ -10,6 +10,9 @@
 
 ### Client-side
 
+* ['Flows'](/guardian/manage-frontend/wiki/Client-side-'Flows')
+  * [Cancellation Flow](/guardian/manage-frontend/wiki/Cancellation-Flow)
+
 ### Server-side
 * [Overview](/guardian/manage-frontend/wiki/Server-side)
 * [IDAPI Integration](/guardian/manage-frontend/wiki/IDAPI-Integration)
