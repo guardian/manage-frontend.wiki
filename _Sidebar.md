@@ -11,6 +11,7 @@
 ### Client-side
 * [Overview](/guardian/manage-frontend/wiki/Client-side)
 * [Client-side routing](/guardian/manage-frontend/wiki/Client-side-routing)
+* [Cookie Consent Banner](/guardian/manage-frontend/wiki/Cookie-Consent-Banner)
 * [Sentry](/guardian/manage-frontend/wiki/Client-side-Sentry)
 * [Ophan & GA Tracking](/guardian/manage-frontend/wiki/Ophan-&-GA-Tracking)
 * [Design Systems](/guardian/manage-frontend/wiki/Design-Systems)
