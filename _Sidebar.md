@@ -16,6 +16,7 @@
 
 ### Server-side
 * [Overview](/guardian/manage-frontend/wiki/Server-side)
+* [Sentry](/guardian/manage-frontend/wiki/Server-side-Sentry)
 * [IDAPI Integration](/guardian/manage-frontend/wiki/IDAPI-Integration)
 * [Config](https://github.com/guardian/manage-frontend/wiki/Config)
 * [Caching](https://github.com/guardian/manage-frontend/wiki/Caching)
