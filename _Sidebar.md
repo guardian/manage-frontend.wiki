@@ -6,7 +6,7 @@
 
 ### Core/Shared
 * [Product Types](https://github.com/guardian/manage-frontend/wiki/Product-Types)
-* [ProductDetail](https://github.com/guardian/manage-frontend/wiki/ProductDetail)
+* [`ProductDetail`](https://github.com/guardian/manage-frontend/wiki/ProductDetail)
 
 ### Client-side
 * [Overview](/guardian/manage-frontend/wiki/Client-side)
