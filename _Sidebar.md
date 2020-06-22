@@ -11,6 +11,7 @@
 ### Client-side
 * [Overview](/guardian/manage-frontend/wiki/Client-side)
 * [Sentry](/guardian/manage-frontend/wiki/Client-side-Sentry)
+* [Account Overview](https://github.com/guardian/manage-frontend/wiki/Account-Overview)
 * ['Flows'](/guardian/manage-frontend/wiki/Client-side-'Flows')
   * [Cancellation Flow](/guardian/manage-frontend/wiki/Cancellation-Flow)
 
