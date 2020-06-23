@@ -7,5 +7,6 @@ Beyond the [TODOs in the code](https://github.com/guardian/manage-frontend/searc
 * Replace replica of dotcom footer (which is probably out of date) with a design systems component (and ideally the same 'skinnier' footer like that in `support-frontend`.
 * Address overhaul
 * payment method switching
+* alarms based on metrics dashboard (e.g. no payment updates in the last hour) - see [Server-side Logging & Metrics](https://github.com/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics)
 
 ... + more as I think of them.
