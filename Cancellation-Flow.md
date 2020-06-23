@@ -29,6 +29,6 @@ IMPORTANTLY the first thing that happens when this step loads is it calls [`canc
 Then if `cancellation.flowWrapper` of the given `ProductType` is specified (e.g. GW & Voucher use `physicalSubsCancellationFlowWrapper`) it will make calls to [`holiday-stop-api` ](https://github.com/guardian/support-service-lambdas/tree/master/handlers/holiday-stop-api) and potentially [`delivery-records-api`](https://github.com/guardian/support-service-lambdas/tree/master/handlers/delivery-records-api) to check for outstanding credits which will need to be manually refunded. If any are returned then this can put the flow into 'escalated' mode.
 
 Once the above is done, it presents the page itself and based on the reason selected includes...
-- some intro copy (which aims to 'save' the customer and prevent cancellation)
-- if in 'escalated' mode at this point, and extra paragraph explaining that
+- some intro copy (which aims to _'save'_ the customer and prevent cancellation)
+- if in 'escalated' mode at this point, an extra paragraph explaining that
 - a free-text feedback box (unless `skipFeedback: true` on the cancellation reason metadata), which can be submitted directly via the `Submit feedback` button, which will make a further call to [`cancellation-sf-cases-api`](https://github.com/guardian/support-service-lambdas/tree/master/handlers/cancellation-sf-cases-api) which updates the 'Description' on the SF case. The free text will still be submitted if the customer clicks `Confirm cancellation` (the GA event action will be `submitted` or `submitted silently` respectively), but we still present the dedicated 'Submit feedback' button on its own in-case the customer wants to explain a problem / vent without actually cancelling. 
