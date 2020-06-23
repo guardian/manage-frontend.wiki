@@ -8,5 +8,6 @@ Beyond the [TODOs in the code](https://github.com/guardian/manage-frontend/searc
 * Address overhaul
 * payment method switching
 * alarms based on metrics dashboard (e.g. no payment updates in the last hour) - see [Server-side Logging & Metrics](https://github.com/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics)
+* payment method re-use for subs
 
 ... + more as I think of them.
