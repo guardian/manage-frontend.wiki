@@ -1,6 +1,5 @@
 ## Entering the flow
-_see https://github.com/guardian/manage-frontend/pull/444 for more info_
-Following https://github.com/guardian/members-data-api/pull/459 we now get a new top level object with key `selfServiceCancellation` on our `ProductDetail` type, for example...
+Following [members-data-api/pull/459](https://github.com/guardian/members-data-api/pull/459) we now get a new top level object with key `selfServiceCancellation` on our `ProductDetail` type, for example...
 
   ![image](https://user-images.githubusercontent.com/19289579/85270295-fcde8600-b470-11ea-976c-4d762ef2e35e.png)
 
@@ -12,7 +11,7 @@ Following https://github.com/guardian/members-data-api/pull/459 we now get a new
 ![image](https://user-images.githubusercontent.com/19289579/85272697-6f9d3080-b474-11ea-8d90-849ad6b437b1.png)
  ...OR nothing if the sub is already cancelled. 
 
-The above both link to cancellation flow regardless and then the cancellation flow either displays the existing 3-step self-service flow OR...
+## Step 1 : `/cancel/`_`{urlPart of product}`_
+The above CTAs both link to cancellation flow regardless and then depending on `selfServiceCancellation` and whether cancellation is configured for the given `ProductType` in `productTypes.tsx`, it will EITHER show...
 
-- a new `ContactUsToCancel` component which displays contact details (filtered by the properties in the new `selfServiceCancellation` from the API - which required a refactor of `callCenterEmailAndNumbers.tsx`)...
-![Screenshot 2020-06-19 at 16 28 36](https://user-images.githubusercontent.com/2510683/85150077-fc17db00-b249-11ea-930a-633b427af1ad.png)
+- a `ContactUsToCancel` component which displays contact details (filtered by the properties in the new `selfServiceCancellation` from the API - which required a refactor of `callCenterEmailAndNumbers.tsx`) - see [manage-frontend/pull/444](https://github.com/guardian/manage-frontend/pull/444)
