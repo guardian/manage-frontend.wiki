@@ -3,15 +3,13 @@ Following [members-data-api/pull/459](https://github.com/guardian/members-data-a
 
   ![image](https://user-images.githubusercontent.com/19289579/85270295-fcde8600-b470-11ea-976c-4d762ef2e35e.png)
 
-... which we use to drive...
-
-- `CancellationCTA` component (part of `manageProduct.tsx`) which, depending on what we get from the API, shows either... 
+... which we use to drive the `CancellationCTA` component (part of `manageProduct.tsx`) which, depending on what we get from the API, shows EITHER... 
 
 ![image](https://user-images.githubusercontent.com/19289579/85272233-ceae7580-b473-11ea-82f0-86d18321bd9e.png)
 
 ...OR... 
 
-![image](https://user-images.githubusercontent.com/19289579/85272697-6f9d3080-b474-11ea-8d90-849ad6b437b1.png)
+- ![image](https://user-images.githubusercontent.com/19289579/85272697-6f9d3080-b474-11ea-8d90-849ad6b437b1.png)
 
  ...OR nothing if the sub is already cancelled. 
 
