@@ -1,5 +1,5 @@
 ## Entering the flow
-Following [members-data-api/pull/459](https://github.com/guardian/members-data-api/pull/459) we now get a new top level object with key `selfServiceCancellation` on our `ProductDetail` type, for example...
+Following [members-data-api/pull/459](https://github.com/guardian/members-data-api/pull/459) we get a top level object with key `selfServiceCancellation` on our `ProductDetail` type, for example...
 
   ![image](https://user-images.githubusercontent.com/19289579/85270295-fcde8600-b470-11ea-976c-4d762ef2e35e.png)
 
