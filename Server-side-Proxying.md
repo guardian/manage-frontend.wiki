@@ -4,4 +4,4 @@ In `manage-frontend` (with the exception of the [Identity tabs](https://github.c
 * nice meaningful API endpoints (e.g. `/api/payment/card/:subscriptionName`) - re-mapping the endpoints on all the various APIs (which can't easily be changed at source as other services may be using them)
 * detailed logging of all API interactions (rather than always having to visit the logs of all the APIs individually) - see https://github.com/guardian/manage-frontend/pull/373
 * add additional headers containing server-side only values, such as secrets for example - see [wiki/Proxying-API-Gateway-Lambdas](https://github.com/guardian/manage-frontend/wiki/Proxying-API-Gateway-Lambdas)
-* so we can transform responses (add/remove/restructure) should we need to (_although not currently using this capability_)
+* so we can transform responses (add/remove/restructure) should we need to (_although not really using this capability currently_)
