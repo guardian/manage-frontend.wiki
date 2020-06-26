@@ -1,5 +1,7 @@
 [Navigating this codebase](https://github.com/guardian/manage-frontend/wiki/Navigating-this-codebase)
 
+[Commiting, PRs & releasing](https://github.com/guardian/manage-frontend/wiki/Navigating-this-codebase)
+
 [HOW TOs](https://github.com/guardian/manage-frontend/wiki/HOW-TOs)
 
 [Major TODOs](https://github.com/guardian/manage-frontend/wiki/Major-TODOs)
