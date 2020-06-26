@@ -37,4 +37,7 @@ Notable TypeScript features that you will see used a fair bit are...
     ```
 
 ## Emotion 💅 (styled components / CSS)
-TODO
+`manage-frontend` takes a 'styled components' approach to CSS achieved with [Emotion](https://emotion.sh/). Standard HTML react components all accept a `css` attribute, and we use a blend of 
+
+
+There is one exception to this styling approach; in the ['Holiday Stops Flow'](https://github.com/guardian/manage-frontend/wiki/Holiday-Stops-Flow) where we had to use [`raw-loader`](https://github.com/guardian/manage-frontend/commit/3069c762859f1e06842e503ec342cdd25668f82c) to use the css file from the date picker library.
