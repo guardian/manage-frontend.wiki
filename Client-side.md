@@ -37,7 +37,15 @@ Notable TypeScript features that you will see used a fair bit are...
     ```
 
 ## Emotion 💅 (styled components / CSS)
-`manage-frontend` takes a 'styled components' approach to CSS achieved with [Emotion](https://emotion.sh/). Standard HTML react components all accept a `css` attribute, and we use a blend of 
+`manage-frontend` takes a 'styled components' approach to CSS achieved with [Emotion](https://emotion.sh/). 
+
+Standard HTML react components all accept a `css` attribute, and we use a blend of 'object style' and 'literal style', see...
+| | object style | literal style |
+| --- | --- | --- |
+| **Example** | ```<div css={textAlign: "right"}></div>```| ```<div css={css`text-align: right`}></div>``` |
+| **Benefits** | <ul><li>Type checked CSS 😍</li><li>more familiar if in a JS mindset, which the engineer will be</li><li>leveraging spread and destructing works really nicely to combine styles - useful for re-use</li></ul> | <ul><li>Standard CSS, so more familiar to everyone and more accessible to designers etc.</li><li>Copy/paste from designs or existing CSS is easier (although IDE plugins can do translation to/from 'object style'</li></ul> |
+
+... we've not yet found a need to standardise on one approach (as they're both straight-forward) so it's personal preference currently.
 
 
 There is one exception to this styling approach; in the ['Holiday Stops Flow'](https://github.com/guardian/manage-frontend/wiki/Holiday-Stops-Flow) where we had to use [`raw-loader`](https://github.com/guardian/manage-frontend/commit/3069c762859f1e06842e503ec342cdd25668f82c) to use the css file from the date picker library.
