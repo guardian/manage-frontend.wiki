@@ -1,4 +1,3 @@
-React
 `manage-frontend` is primarily a client-side single page **React** app, but with '[client-side routing](https://github.com/guardian/manage-frontend/wiki/Client-side-routing)' and some minimal '[server-side-rendering](https://github.com/guardian/manage-frontend/wiki/Server-side-rendering)'.
 
 It makes lots of [AJAX/Async API calls](https://github.com/guardian/manage-frontend/wiki/AJAX---AsyncLoader) to various different services (the vast majority of which are [proxied via the node backend](https://github.com/guardian/manage-frontend/wiki/Server-side-Proxying)).
