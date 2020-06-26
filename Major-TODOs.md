@@ -9,5 +9,6 @@ Beyond the [TODOs in the code](https://github.com/guardian/manage-frontend/searc
 * payment method switching
 * alarms based on metrics dashboard (e.g. no payment updates in the last hour) - see [Server-side Logging & Metrics](https://github.com/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics)
 * payment method re-use for subs
+* migrate all class-based components to function (with hooks) - exercise caution
 
 ... + more as I think of them.
