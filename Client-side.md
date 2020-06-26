@@ -1,7 +1,7 @@
 React
 `manage-frontend` is primarily a client-side single page **React** app, but with '[client-side routing](https://github.com/guardian/manage-frontend/wiki/Client-side-routing)' and some minimal '[server-side-rendering](https://github.com/guardian/manage-frontend/wiki/Server-side-rendering)'.
 
-It makes lots of AJAX/Async API calls to various different services (the vast majority of which are proxied via the node backend).
+It makes lots of [AJAX/Async API calls](https://github.com/guardian/manage-frontend/wiki/AJAX---AsyncLoader) to various different services (the vast majority of which are [proxied via the node backend](https://github.com/guardian/manage-frontend/wiki/Server-side-Proxying)).
 
 #### State Management
 In `manage-frontend` we have so far managed to **avoid the need for complex state management frameworks** like Redux. Instead, getting by with a combination of...
