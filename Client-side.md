@@ -12,7 +12,28 @@ As with the entire codebase we use TypeScript.
 
 You will observe a convention for defining the shape of _props_ and _state_ with interfaces of the same name as the component plus `Props` or `State` respectively (e.g. `MyStatefulComponent` will have interfaces defined somewhere near called `MyStatefulComponentProps` and `MyStatefulComponentState`).
 
-TODO
+Notable TypeScript features that you will see used a fair bit are...
+* '[optional chaining](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-7.html#optional-chaining)'
+* the beautiful ['`is` predicate functions'](https://www.typescriptlang.org/docs/handbook/advanced-types.html#using-type-predicates) which means we can define functions which not only allow us define our own conditions to confirm if the parameter adheres to a particular type/interface but also performs and implicit cast on the variable(s) in question on subsequent usages, for example given this function...
+  ```typescript
+  function hasContactId(
+    productDetail: ProductDetail
+  ): productDetail is ProductDetailWithContactId {
+    return !!productDetail.subscription.contactId;
+  }
+  ```
+  * notice the different types on `before` and `after` when using the above function (given `productDetail:ProductDetail`)...
+    ```typescript
+    const before: string | undefined = productDetail.subscription.contactId;
+    if( hasContactId(productDetail) ){
+      const after: string = productDetail.subscription.contactId; // because productDetail has been cast to ProductDetailWithContactId
+    }
+    ```
+  * this works really nicely with in-built functions like `filter`...
+    ```typescript
+    const before: ProductDetail[] = []; // imagine this was full of ProductDetail (some of which had .subscription.contactId defined)
+    const after: ProductDetailWithContactId[] = before.filter( hasContactId ) // notice the array is now an array of ProductDetailWithContactId
+    ```
 
 ## Emotion 💅 (styled components / CSS)
 TODO
