@@ -3,4 +3,6 @@ As mentioned in [wiki/Navigating-this-codebase](https://github.com/guardian/mana
 So far we've not imposed a PR template but would be happy if a carefully considered one were introduced.
 
 ### Releasing
-TODO (`build-tc` & team city [branches, PR builds & master)], PROUT, link to [wiki/AWS-infrastructure](https://github.com/guardian/manage-frontend/wiki/AWS-infrastructure)
+* `build-tc` & team city [branches, PR builds & master)]
+* RiffRaff CD & PROUT with link to [wiki/AWS-infrastructure](https://github.com/guardian/manage-frontend/wiki/AWS-infrastructure)
+* Sentry monitoring (plus GA & CloudWatch)
