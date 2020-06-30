@@ -13,7 +13,7 @@ interface Event {
   eventValue?: number;
 }
 ```
-... which closely follows the structure expected by GA, but with additional optional product info for Ophan (note though that Ophan has fewer fields so some of those values provided are just chucked into the `labels` of the Ophan component event).
+... which closely follows the structure expected by GA, but with additional optional product info for Ophan (note though that Ophan has fewer fields so some of those values provided are just chucked into the `labels` array of the Ophan component event).
 
 ### Ophan
 Since `manage-frontend` is a 'Single Page App' it required changes to the default tracking mechanism in Ophan (which only tracks url onload) and so manage uses a [custom tracker script](https://github.com/guardian/ophan/blob/master/tracker-js/assets/coffee/ophan/manage-my-account.coffee) in the [`ophan-tracker-js` npm package](https://www.npmjs.com/package/ophan-tracker-js), which is loaded in `app/client/user.ts` (where the [client-side React hydration after SSR](https://github.com/guardian/manage-frontend/wiki/Server-side-rendering) takes place and the [client-side Sentry](https://github.com/guardian/manage-frontend/wiki/Client-side-Sentry) initialisation occurs) with...
