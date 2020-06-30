@@ -10,9 +10,11 @@ The `build-tc` script at the root of `manage-frontend` after installing `yarn` a
 * `yarn riffraff`
 
 [The TeamCity project](https://teamcity.gutools.co.uk/buildConfiguration/memsub_AccountFrontend_Build) is configured to run the above script and `snyk monitor` (for accurate results)
-![image](https://user-images.githubusercontent.com/19289579/86164805-4599dd00-bb0a-11ea-988a-a87960050b15.png). It's configured to build branches, [PR preview builds](https://blog.jetbrains.com/teamcity/2019/08/building-github-pull-requests-with-teamcity/) (only if the PR author is in the Guardian org) and of course `master` once merged.
+![image](https://user-images.githubusercontent.com/19289579/86164805-4599dd00-bb0a-11ea-988a-a87960050b15.png)
+It's configured to build branches, [PR preview builds](https://blog.jetbrains.com/teamcity/2019/08/building-github-pull-requests-with-teamcity/) (only if the PR author is in the Guardian org) and of course `master` once merged.
 
+This makes it visible in [RiffRaff](https://github.com/guardian/riff-raff) with the name `support:manage-frontend` as per `riff-raff.yaml`. [Scheduled Deployments](https://riffraff.gutools.co.uk/deployment/schedule) (`0 30 7 ? * TUE *`) and [Continuous Deployment](https://riffraff.gutools.co.uk/deployment/continuous) (on `master) are configured for `manage-frontend`. Since manage runs on EC2 instances (see [wiki/AWS-infrastructure](https://github.com/guardian/manage-frontend/wiki/AWS-infrastructure)) the `riff-raff.yaml` defines a `cloudformation` deployment step followed by a `autoscaling` deployment... fairly standard.
 
- & team city [branches, PR builds & master)]
-* RiffRaff CD & PROUT with link to [wiki/AWS-infrastructure](https://github.com/guardian/manage-frontend/wiki/AWS-infrastructure)
+The standard 
+* RiffRaff CD & PROUT with link to 
 * Sentry monitoring (plus GA & CloudWatch)
