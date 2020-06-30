@@ -39,7 +39,7 @@
 * [Server-side rendering](/guardian/manage-frontend/wiki/Server-side-rendering)
 * [Logging & Metrics](/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics)
 * [Sentry](/guardian/manage-frontend/wiki/Server-side-Sentry)
-* [Payment Failure Magic Links](/guardian/manage-frontend/wiki/Payment-Failure-Magic-Links)
+* [Payment Failure Magic 🔗s](/guardian/manage-frontend/wiki/Payment-Failure-Magic-Links)
 * [Proxying](/guardian/manage-frontend/wiki/Server-side-Proxying)
   * [API Gateway Lambdas](/guardian/manage-frontend/wiki/Proxying-API-Gateway-Lambdas)
   * [members-data-api](/guardian/manage-frontend/wiki/Proxying-members-data-api)
