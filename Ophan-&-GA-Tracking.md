@@ -15,7 +15,7 @@ interface Event {
 ```
 ... which closely follows the structure expected by GA, but with additional optional product info for Ophan (although that Ophan has fewer fields so some of those values provided are just chucked into the `labels` of the Ophan component event).
 
-#### Ophan
+### Ophan
 Since `manage-frontend` is a 'Single Page App' it required changes to the default tracking mechanism in Ophan (which only tracks url onload) and so manage uses a [custom tracker script](https://github.com/guardian/ophan/blob/master/tracker-js/assets/coffee/ophan/manage-my-account.coffee) in the [`ophan-tracker-js` npm package](https://www.npmjs.com/package/ophan-tracker-js), which is loaded in `app/client/user.ts` (where the [client-side React hydration after SSR](https://github.com/guardian/manage-frontend/wiki/Server-side-rendering) takes place and the [client-side Sentry](https://github.com/guardian/manage-frontend/wiki/Client-side-Sentry) initialisation occurs) with...
 ```typescript
 import "ophan-tracker-js/build/ophan.manage-my-account";
@@ -23,9 +23,10 @@ import "ophan-tracker-js/build/ophan.manage-my-account";
 
 D&I teams have built interesting dashboards from the page views and component events, but it's less good for ad-hoc bits of insight.
 
-#### GA (Google Analytics)
+### GA (Google Analytics)
 Rather than being loaded via Google Tag Manager (GTM), GA is loaded directly (primarily to ensure engineering oversight about exactly what scripts are added on manage.theguardian.com) in `app/server/html.ts` (the main html template) then is initialised in the constructor of `AnalyticsTracker`.
 
 The only other notable GA thing is the existing custom dimension `dimension12` for `INTCMP` and `dimension29` for some A/B testing purposes (used during the Account Overview 50% test for example, but not currently used at the time of writing this).
 
-#### Google Optimize
+### Google Optimize
+`manage-frontend` does have Google Optimize integration for doing various A/B tests, but hasn't been used in a long time and the implementation is likely out of date and sub-optimal (indeed the use of `MutationObserver` breaks manage on IE - see https://trello.com/c/6X9kO23S)
