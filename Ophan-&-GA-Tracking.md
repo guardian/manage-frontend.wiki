@@ -28,6 +28,10 @@ Rather than being loaded via Google Tag Manager (GTM), GA is loaded directly (pr
 
 The only other notable GA thing is the existing custom dimension `dimension12` for `INTCMP` and `dimension29` for some A/B testing purposes (used during the Account Overview 50% test for example, but not currently used at the time of writing this).
 
+Within the Google Analytics UI (https://analytics.google.com/) there are two views...
+![image](https://user-images.githubusercontent.com/19289579/86167189-f8b80580-bb0d-11ea-93cc-e2e85018691d.png)
+
+
 ### Google Optimize
 `manage-frontend` does have Google Optimize integration for doing various A/B tests, but hasn't been used in a long time and the implementation is likely out of date and sub-optimal (indeed the use of `MutationObserver` breaks manage on IE - see https://trello.com/c/6X9kO23S).
 
