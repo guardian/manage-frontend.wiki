@@ -30,6 +30,7 @@ The only other notable GA thing is the existing custom dimension `dimension12` f
 
 Within the Google Analytics UI (https://analytics.google.com/) there are two views...
 ![image](https://user-images.githubusercontent.com/19289579/86167189-f8b80580-bb0d-11ea-93cc-e2e85018691d.png)
+... with the `real traffic only` one filtering out internal GNM IPs.
 
 
 ### Google Optimize
