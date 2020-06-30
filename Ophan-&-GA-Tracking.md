@@ -31,4 +31,4 @@ The only other notable GA thing is the existing custom dimension `dimension12` f
 ### Google Optimize
 `manage-frontend` does have Google Optimize integration for doing various A/B tests, but hasn't been used in a long time and the implementation is likely out of date and sub-optimal (indeed the use of `MutationObserver` breaks manage on IE - see https://trello.com/c/6X9kO23S).
 
-It's still initialised in the `AnalyticsTracker` component but pushes the "optimize.activate" instruction manually (on load, on URL changes, on `MutationObserver` changes and explicitly in `GoogleOptimiseAwaitFlagWrapper` although that's not currently used) - see [manage-frontend/pull/100](https://github.com/guardian/manage-frontend/pull/100).
+It's still initialised in the `AnalyticsTracker` component but pushes the `"optimize.activate"` instruction manually (on load, on URL changes, on `MutationObserver` changes and explicitly in `GoogleOptimiseAwaitFlagWrapper` although that's not currently used) - see [manage-frontend/pull/100](https://github.com/guardian/manage-frontend/pull/100).
