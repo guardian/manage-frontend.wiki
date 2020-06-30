@@ -1,6 +1,6 @@
 [Navigating this codebase](https://github.com/guardian/manage-frontend/wiki/Navigating-this-codebase)
 
-[Committing, PRs & releasing](https://github.com/guardian/manage-frontend/wiki/Committing,-PRs-&-releasing)
+[PRs & releasing](https://github.com/guardian/manage-frontend/wiki/PRs-&-releasing)
 
 [HOW TOs](https://github.com/guardian/manage-frontend/wiki/HOW-TOs)
 
