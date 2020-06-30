@@ -11,6 +11,7 @@ The same ought to be done for manage - please update [wiki/Cookie-Consent-Banner
 
 ### Sentry audit
 ### display one-off contributions (mention `members-data-api` changes required)
+### migrate from [`node-riffraff-artefact`](https://github.com/guardian/node-riffraff-artefact) to [`node-riffraff-artifact`](https://github.com/guardian/node-riffraff-artifact)
 ### Migrate the `fulfilment-data-calculator` integration into `members-data-api`
 ### Canned `members-data-api` responses, for both local dev and to facilitate StoryBook & ChromaticQA (visual regression testing)
 ### Replace replica of dotcom footer (which is probably out of date) with a design systems component (and ideally the same 'skinnier' footer like that in `support-frontend`.
