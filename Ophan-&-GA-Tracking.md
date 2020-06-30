@@ -1,6 +1,19 @@
 The `AnalyticsTracker` component in `app/client/components/analytics.tsx` adds the tracking logic to component tree, which uses the Reach Router `Location` component to send [client-side URL changes](https://github.com/guardian/manage-frontend/wiki/Client-side-routing) to BOTH Ophan and GA. 
 
-Notably the file also exports `trackEvent` and `trackEventInOphanOnly` which are used across the codebase for ad-hoc event tracking.
+Notably the file also exports `trackEvent` and `trackEventInOphanOnly` which are used across the codebase for ad-hoc event tracking. Such tracking takes an object as a parameter with shape...
+```typescript
+interface Event {
+  eventCategory: string;
+  eventAction: string;
+  product?: {
+    productType: ProductType;
+    productDetail: ProductDetail;
+  };
+  eventLabel?: string;
+  eventValue?: number;
+}
+```
+... which closely follows the structure expected by GA, but with additional optional product info for Ophan (although that Ophan has fewer fields so some of those values provided are just chucked into the `labels` of the Ophan component event).
 
 #### Ophan
 Since `manage-frontend` is a 'Single Page App' it required changes to the default tracking mechanism in Ophan (which only tracks url onload) and so manage uses a [custom tracker script](https://github.com/guardian/ophan/blob/master/tracker-js/assets/coffee/ophan/manage-my-account.coffee) in the [`ophan-tracker-js` npm package](https://www.npmjs.com/package/ophan-tracker-js), which is loaded in `app/client/user.ts` (where the [client-side React hydration after SSR](https://github.com/guardian/manage-frontend/wiki/Server-side-rendering) takes place and the [client-side Sentry](https://github.com/guardian/manage-frontend/wiki/Client-side-Sentry) initialisation occurs) with...
@@ -11,6 +24,8 @@ import "ophan-tracker-js/build/ophan.manage-my-account";
 D&I teams have built interesting dashboards from the page views and component events, but it's less good for ad-hoc bits of insight.
 
 #### GA (Google Analytics)
-Rather than being loaded via Google Tag Manager (GTM), manage is loaded directly (primarily to ensure engineering oversight about exactly what scripts are added on manage.theguardian.com) in `app/server/html.ts` (the main html template) then is initialised in the constructor of `AnalyticsTracker`. 
+Rather than being loaded via Google Tag Manager (GTM), GA is loaded directly (primarily to ensure engineering oversight about exactly what scripts are added on manage.theguardian.com) in `app/server/html.ts` (the main html template) then is initialised in the constructor of `AnalyticsTracker`.
+
+The only other notable GA thing is the existing custom dimension `dimension12` for `INTCMP` and `dimension29` for some A/B testing purposes (used during the Account Overview 50% test for example, but not currently used at the time of writing this).
 
 #### Google Optimize
