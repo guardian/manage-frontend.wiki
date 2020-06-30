@@ -7,7 +7,7 @@ You will notice quite a number of `export`s in this file, but the two most impor
 ### `PRODUCT_TYPES` map
 This is the main list of specific product types, currently...
 - `membership`
-- `contributions` (which refers to 'recurring contributions', as one-offs don't live in Zuora)
+- `contributions` (conceptually refers to 'recurring contributions', as one-offs don't live in Zuora)
 - `homedelivery`
 - `voucher`
 - `newspaper` (_this is legacy, from when `homedelivery` and `voucher` were one, but there are things which need to happen in Braze before this can be removed_)
