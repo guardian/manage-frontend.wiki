@@ -16,9 +16,20 @@ The same ought to be done for manage - please update [wiki/Cookie-Consent-Banner
 ### Canned `members-data-api` responses, for both local dev and to facilitate StoryBook & ChromaticQA (visual regression testing)
 ### Replace replica of dotcom footer (which is probably out of date) with a design systems component (and ideally the same 'skinnier' footer like that in `support-frontend`.
 ### Address overhaul
-### payment method switching
+### payment method switching (by consolidating payment methods, like the existing-payment-options endpoint, and offering a tick list of subs to change)
 ### alarms based on metrics dashboard (e.g. no payment updates in the last hour) - see [Server-side Logging & Metrics](https://github.com/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics)
 ### payment method re-use for subs
+### identity test-users overhaul
+### GW renewals (proper)
+### identity sign-in flow for LastName/SubID (so `/manage` on subs platform can be fully retired) with nice linking mechanism
+### json validation against TS types
+### security audit (notably content security policy)
+### Robots.txt
+### `<noscript` tag (since manage is all JS)
+### unsupported browser banner (mention previous attempt)
+### bundle size review (purge things, plus code splitting and lazy loading)
+### Increase test coverage (and move to more genuine coverage rather than snapshot testing)
+
 
 ### Replace all React class-based components with hooks-based functional components
 Currently there's a mix of the two approaches (typically newer things are hooks-based) but there's probably some gains to made by making them consistently hooks-based functional components. One should proceed with caution though and do some diligent manual regression testing in such refactors as there are some subtle differences in how the lifecycle works.
