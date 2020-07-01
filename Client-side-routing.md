@@ -7,7 +7,7 @@ This `User` component in this file, contains all the components which represent 
 
 Where these components are nested the `path` is relative to the parent, as explained in [wiki/Client-side-'Flows'](https://github.com/guardian/manage-frontend/wiki/Client-side-'Flows').
 
-You will notice lots of looping over `ProductType`s, typically to product the routes for the ['Flows'](https://github.com/guardian/manage-frontend/wiki/Client-side-'Flows') which have the `urlPart` of the product as part of the `path` (e.g. `/payment/membership`)
+You will notice lots of looping over `ProductType`s, typically to produce the routes for the ['Flows'](https://github.com/guardian/manage-frontend/wiki/Client-side-'Flows') which have the `urlPart` of the product as part of the `path` (e.g. `/payment/membership`)
 
 This file exports...
 * **`BrowserUser`** - brings together `User` from above and [`AnalyticsTracker`](https://github.com/guardian/manage-frontend/wiki/Ophan-&-GA-Tracking). It's used in `user.ts` which is loaded in `app/client/user.ts` where the [client-side React hydration after SSR](https://github.com/guardian/manage-frontend/wiki/Server-side-rendering) takes place.
