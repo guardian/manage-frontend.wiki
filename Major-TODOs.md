@@ -42,5 +42,3 @@ Furthermore the 48hour thing is fairly pointless since the identity accounts don
 
 ### Replace all React class-based components with hooks-based functional components
 Currently there's a mix of the two approaches (typically newer things are hooks-based) but there's probably some gains to made by making them consistently hooks-based functional components. One should proceed with caution though and do some diligent manual regression testing in such refactors as there are some subtle differences in how the lifecycle works.
-
-# ... + more as I think of them.
