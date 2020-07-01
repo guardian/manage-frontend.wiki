@@ -1,6 +1,6 @@
 Beyond the [TODOs in the code](https://github.com/guardian/manage-frontend/search?q=TODO) there are some grander TODOs that ought to be addressed, so below are some notes on each (context, rationale and some ideas for implementation)...
 
-### Replace custom 'consent banner' with that from CMP library
+## Replace custom 'consent banner' with that from CMP library
 Currently (see [wiki/Cookie-Consent-Banner](https://github.com/guardian/manage-frontend/wiki/Cookie-Consent-Banner)) we have a custom implementation of the basic 'consent banner' (as all sub-domains did at the time) however things have moved on and much more is required of the consent banner. Fortunately the wonderful **[@ripecosta](https://github.com/ripecosta)** and **[@GHaberis](https://github.com/GHaberis)** developed a re-usable npm package for the consent banner ([@guardian/consent-management-platform](https://www.npmjs.com/package/@guardian/consent-management-platform)) which is already being adopted by other sub-domains (e.g. [support-frontend/pull/2569](https://github.com/guardian/support-frontend/pull/2569)). 
 
 The same ought to be done for manage - please update [wiki/Cookie-Consent-Banner](https://github.com/guardian/manage-frontend/wiki/Cookie-Consent-Banner) once done. Notable things...
@@ -8,66 +8,66 @@ The same ought to be done for manage - please update [wiki/Cookie-Consent-Banner
 * currently the consent banner does not display for the payment flows (achieved using an additional `Router` [in the client-side routing](https://github.com/guardian/manage-frontend/wiki/Client-side-routing#appclientcomponentsusertsx)) to avoid drop-off on our most critical journey (especially as some users will be coming to the payment flows via [payment failure magic link](https://github.com/guardian/manage-frontend/wiki/Payment-Failure-Magic-Links)). **This decision probably needs to be revisited to ensure compliance with necessary regulations.**
 * The [Ophan/GA tracking](https://github.com/guardian/manage-frontend/wiki/Ophan-&-GA-Tracking) will need to be wrapped in the consent check **before** being added to the page etc. 
 
-### Canned `members-data-api` responses, for both local dev and to facilitate StoryBook & ChromaticQA (visual regression testing)
+## Canned `members-data-api` responses, for both local dev and to facilitate StoryBook & ChromaticQA (visual regression testing)
 Whilst we have some very basic Jest snapshot testing of top-level components, we really could do with a more comprehensive visual regression testing solution. [Storybook](https://storybook.js.org/) and [ChromaticQA](https://www.chromatic.com/) have proved super useful for other teams so it makes total sense to introduce them in `manage-frontend`.
 
 The main challenge would be to have some canned `members-data-api` responses to feed lots of higher level components to ensure such a solution would be comprehensive enough to catch regressions. This could be used for local development too and would mean instant responses (can be quite painful right now with lots of subs - as DEV/CODE `members-data-api` is quite slow - because Zuora is slow) we could build up quite a suite of canned responses to exemplify the multitude of product scenarios and subscription states that `manage-frontend` supports.
 
-### Sentry audit
+## Sentry audit
 TODO
 
-### display one-off contributions (mention `members-data-api` changes required)
+## display one-off contributions (mention `members-data-api` changes required)
 TODO
 
-### migrate from [`node-riffraff-artefact`](https://github.com/guardian/node-riffraff-artefact) to [`node-riffraff-artifact`](https://github.com/guardian/node-riffraff-artifact)
+## migrate from [`node-riffraff-artefact`](https://github.com/guardian/node-riffraff-artefact) to [`node-riffraff-artifact`](https://github.com/guardian/node-riffraff-artifact)
 TODO
 
-### Migrate the `fulfilment-date-calculator` integration into `members-data-api`
+## Migrate the `fulfilment-date-calculator` integration into `members-data-api`
 TODO
 
-### Replace replica of dotcom footer (which is probably out of date) with a design systems component (and ideally the same 'skinnier' footer like that in `support-frontend`.
+## Replace replica of dotcom footer (which is probably out of date) with a design systems component (and ideally the same 'skinnier' footer like that in `support-frontend`.
 TODO
 
-### Address overhaul
+## Address overhaul
 TODO
 
 ### payment method switching (by consolidating payment methods, like the existing-payment-options endpoint, and offering a tick list of subs to change)
 TODO
 
-### alarms based on metrics dashboard (e.g. no payment updates in the last hour) - see [Server-side Logging & Metrics](https://github.com/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics)
+## alarms based on metrics dashboard (e.g. no payment updates in the last hour) - see [Server-side Logging & Metrics](https://github.com/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics)
 TODO
 
-### payment method re-use for subs
+## payment method re-use for subs
 TODO
 
-### GW renewals (proper)
+## GW renewals (proper)
 TODO
 
-### identity sign-in flow for LastName/SubID (so `/manage` on subs platform can be fully retired) with nice linking mechanism
+## identity sign-in flow for LastName/SubID (so `/manage` on subs platform can be fully retired) with nice linking mechanism
 TODO
 
-### json validation against TS types
+## json validation against TS types
 TODO
 
-### security audit (notably content security policy)
+## security audit (notably content security policy)
 TODO
 
-### Robots.txt
+## Robots.txt
 TODO
 
-### `<noscript` tag (since manage is all JS)
+## `<noscript` tag (since manage is all JS)
 TODO
 
-### unsupported browser banner (mention previous attempt)
+## unsupported browser banner (mention previous attempt)
 TODO
 
-### bundle size review (purge things, plus code splitting and lazy loading)
+## bundle size review (purge things, plus code splitting and lazy loading)
 TODO
 
-### Increase test coverage (and move to more genuine coverage rather than snapshot testing)
+## Increase test coverage (and move to more genuine coverage rather than snapshot testing)
 TODO
 
-### overhaul `test-users` across RR (to become Identity feature)
+## overhaul `test-users` across RR (to become Identity feature)
 Although not purely a `manage-frontend` TODO, this would simplify how `test-users` work in manage (see [wiki/test-users](https://github.com/guardian/manage-frontend/wiki/test-users)) by not having to rely on the `X-Gu-Membership-Test-User` header from `members-data-api` to then send on to other APIs.
 
 It would be much better if we abandoned the whole 48hour special strings (that can be produced on the `/test-user` endpoints of our acquisitions platforms) which require library dependencies on so many of our systems and are a constant source of confusion for many people. Instead if Identity team...
@@ -77,5 +77,5 @@ It would be much better if we abandoned the whole 48hour special strings (that c
 
 Furthermore the 48hour thing is fairly pointless since the identity accounts don't get deleted after the 48hours expire, they simply make the systems silently flip back from pointing to UAT Zuora/Salesforce to the normal environment for the Stage. 
 
-### Replace all React class-based components with hooks-based functional components
+## Replace all React class-based components with hooks-based functional components
 Currently there's a mix of the two approaches (typically newer things are hooks-based) but there's probably some gains to made by making them consistently hooks-based functional components. One should proceed with caution though and do some diligent manual regression testing in such refactors as there are some subtle differences in how the lifecycle works.
