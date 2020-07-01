@@ -19,7 +19,9 @@ The same ought to be done for manage - please update [wiki/Cookie-Consent-Banner
 ### payment method switching (by consolidating payment methods, like the existing-payment-options endpoint, and offering a tick list of subs to change)
 ### alarms based on metrics dashboard (e.g. no payment updates in the last hour) - see [Server-side Logging & Metrics](https://github.com/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics)
 ### payment method re-use for subs
-### identity test-users overhaul
+
+### overhaul `test-users` across RR (to become Identity feature)
+
 ### GW renewals (proper)
 ### identity sign-in flow for LastName/SubID (so `/manage` on subs platform can be fully retired) with nice linking mechanism
 ### json validation against TS types
