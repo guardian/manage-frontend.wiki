@@ -9,9 +9,9 @@ Where these components are nested the `path` is relative to the parent, as expla
 
 You will notice lots of looping over `ProductType`s, typically to produce the routes for the ['Flows'](https://github.com/guardian/manage-frontend/wiki/Client-side-'Flows') which have the `urlPart` of the product as part of the `path` (e.g. `/payment/membership`)
 
+Note that we don't have a 'not found' page and instead just redirect back to the root (`/`) - which hosts [Account Overview](https://github.com/guardian/manage-frontend/wiki/Account-Overview).
+
 This file exports...
 * **`BrowserUser`** - brings together `User` from above and [`AnalyticsTracker`](https://github.com/guardian/manage-frontend/wiki/Ophan-&-GA-Tracking). It's used in `user.ts` which is loaded in `app/client/user.ts` where the [client-side React hydration after SSR](https://github.com/guardian/manage-frontend/wiki/Server-side-rendering) takes place.
-
-Note that we don't have a 'not found' page and instead just redirect back to the root (`/`) - which hosts [Account Overview](https://github.com/guardian/manage-frontend/wiki/Account-Overview).
 
 * **`ServerUser`** - takes in a `url` param (see [wiki/Server-side-routing](https://github.com/guardian/manage-frontend/wiki/Server-side-routing)) and wraps the `User` component in a `ServerLocation` which facilitates [wiki/Server-side-rendering](https://github.com/guardian/manage-frontend/wiki/Server-side-rendering).
