@@ -25,7 +25,7 @@ Right now we only display recurring contributions (as they come from Zuora via `
 This feature exists in the current designs but has yet to be prioritised, presumably because the user can't actually 'manage' anything about the contribution(s) as they're, well, 'one-off'. Once implemented though it will be better UX as well as providing a quick way for customers to contribute again, or better yet start a recurring contribution.
 
 ## migrate from [`node-riffraff-artefact`](https://github.com/guardian/node-riffraff-artefact) to [`node-riffraff-artifact`](https://github.com/guardian/node-riffraff-artifact)
-TODO
+`manage-frontend` still relies on the legacy [`node-riffraff-artefact`](https://github.com/guardian/node-riffraff-artefact) for its riff-raff integration and artifact creation. This really ought upgraded to use [`node-riffraff-artifact`](https://github.com/guardian/node-riffraff-artifact) - should be easy enough.
 
 ## Migrate the `fulfilment-date-calculator` integration into `members-data-api`
 TODO
