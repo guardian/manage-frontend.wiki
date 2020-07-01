@@ -9,11 +9,15 @@ The same ought to be done for manage - please update [wiki/Cookie-Consent-Banner
 * currently the consent banner does not display for the payment flows (achieved using an additional `Router` [in the client-side routing](https://github.com/guardian/manage-frontend/wiki/Client-side-routing#appclientcomponentsusertsx)) to avoid drop-off on our most critical journey (especially as some users will be coming to the payment flows via [payment failure magic link](https://github.com/guardian/manage-frontend/wiki/Payment-Failure-Magic-Links)). **This decision probably needs to be revisited to ensure compliance with necessary regulations.**
 * The [Ophan/GA tracking](https://github.com/guardian/manage-frontend/wiki/Ophan-&-GA-Tracking) will need to be wrapped in the consent check **before** being added to the page etc. 
 
+### Canned `members-data-api` responses, for both local dev and to facilitate StoryBook & ChromaticQA (visual regression testing)
+Whilst we have some very basic Jest snapshot testing of top-level components, we really could do with a more comprehensive visual regression testing solution. [Storybook](https://storybook.js.org/) and [ChromaticQA](https://www.chromatic.com/) have proved super useful for other teams so it makes total sense to introduce them in `manage-frontend`.
+
+The main challenge would be to have some canned `members-data-api` responses to feed lots of higher level components to ensure such a solution would be comprehensive enough to catch regressions. This could be used for local development too and would mean instant responses (can be quite painful right now with lots of subs - as DEV/CODE `members-data-api` is quite slow - because Zuora is slow) we could build up quite a suite of canned responses to exemplify the multitude of product scenarios and subscription states that `manage-frontend` supports.
+
 ### Sentry audit
 ### display one-off contributions (mention `members-data-api` changes required)
 ### migrate from [`node-riffraff-artefact`](https://github.com/guardian/node-riffraff-artefact) to [`node-riffraff-artifact`](https://github.com/guardian/node-riffraff-artifact)
 ### Migrate the `fulfilment-date-calculator` integration into `members-data-api`
-### Canned `members-data-api` responses, for both local dev and to facilitate StoryBook & ChromaticQA (visual regression testing)
 ### Replace replica of dotcom footer (which is probably out of date) with a design systems component (and ideally the same 'skinnier' footer like that in `support-frontend`.
 ### Address overhaul
 ### payment method switching (by consolidating payment methods, like the existing-payment-options endpoint, and offering a tick list of subs to change)
