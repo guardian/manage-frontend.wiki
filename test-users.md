@@ -1,4 +1,9 @@
-TODO
+For local development (and `CODE`) new contributions and subscriptions can be created using `https://support.code.dev-theguardian.com ` (only accessible inside GNM network), when signed-in with an account...
+* if you need to receive emails (e.g. holiday stops confirmation, delivery address change confirmation etc) then use your guardian email with the `+` trick (e.g. `tom.richards+meaningfulname@guardian.com`)
+* if you dont need to get emails then you can use `meaningfulname@gu.com` (as `@gu.com` is an email black-hole)
+...where `meaningfulname` refers to the purpose of the account (e.g. `gw_fix`)
+
+Note that DEV & CODE identity use the same DB, so you can sign-in with the same creds (in fact under normal circumstances local nginx is configured to proxy CODE `identity-frontend` onto `profile.thegulocal.com` for sign-in etc.).
 
 ### `test-user`s
 _Also see [/support-frontend/wiki/Test-users](/guardian/support-frontend/wiki/Test-users)._
