@@ -32,7 +32,13 @@ The same ought to be done for manage - please update [wiki/Cookie-Consent-Banner
 ### Increase test coverage (and move to more genuine coverage rather than snapshot testing)
 
 ### overhaul `test-users` across RR (to become Identity feature)
-Although not purely a `manage-frontend` TODO, this would simplify how `test-users` work in manage (see [wiki/test-users](https://github.com/guardian/manage-frontend/wiki/test-users) by not having to rely on the `X-Gu-Membership-Test-User` header from `members-data-api` to then send on to other APIs. 
+Although not purely a `manage-frontend` TODO, this would simplify how `test-users` work in manage (see [wiki/test-users](https://github.com/guardian/manage-frontend/wiki/test-users) by not having to rely on the `X-Gu-Membership-Test-User` header from `members-data-api` to then send on to other APIs.
+
+It would be much better if we abandoned the whole 48hour special strings that can be produced on the `/test-user` endpoints of our acquisitions platform(s), which require library dependencies on so many of our systems. Instead if Identity team...
+* added a boolean test-user column in there DB
+* exposed it via a flag in their IDAPI endpoints (notably for manage the `/auth/redirect` endpoint - see [wiki/Identity-Integration](https://github.com/guardian/manage-frontend/wiki/Identity-Integration))
+* provide either an alternate sign-in flow or a URL param on the current flow to set this flag on the user
+Furthermore the 48hour thing is fairly pointless since the identity accounts don't get deleted after the 48hours expire, they simply make the systems silently flip back from pointing to UAT Zuora/Salesforce to the normal environment for the Stage. 
 
 ### Replace all React class-based components with hooks-based functional components
 Currently there's a mix of the two approaches (typically newer things are hooks-based) but there's probably some gains to made by making them consistently hooks-based functional components. One should proceed with caution though and do some diligent manual regression testing in such refactors as there are some subtle differences in how the lifecycle works.
