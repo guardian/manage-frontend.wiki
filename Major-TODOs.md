@@ -37,7 +37,8 @@ Although not purely a `manage-frontend` TODO, this would simplify how `test-user
 It would be much better if we abandoned the whole 48hour special strings (that can be produced on the `/test-user` endpoints of our acquisitions platforms) which require library dependencies on so many of our systems and are a constant source of confusion for many people. Instead if Identity team...
 * added a boolean test-user column in there DB
 * exposed it via a flag in their IDAPI endpoints (notably for manage the `/auth/redirect` endpoint - see [wiki/Identity-Integration](https://github.com/guardian/manage-frontend/wiki/Identity-Integration))
-* provide either an alternate sign-in flow or a URL param on the current flow to set this flag on the user
+* provided either an alternate sign-in flow or a URL param on the current flow to set this flag on the user
+
 Furthermore the 48hour thing is fairly pointless since the identity accounts don't get deleted after the 48hours expire, they simply make the systems silently flip back from pointing to UAT Zuora/Salesforce to the normal environment for the Stage. 
 
 ### Replace all React class-based components with hooks-based functional components
