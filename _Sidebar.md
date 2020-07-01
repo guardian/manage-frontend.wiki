@@ -6,9 +6,8 @@
 
 [**Major TODOs**](https://github.com/guardian/manage-frontend/wiki/Major-TODOs)
 
-[test-users](https://github.com/guardian/manage-frontend/wiki/test-users)
-
 ### Core/Shared
+* [test-users](https://github.com/guardian/manage-frontend/wiki/test-users)
 * [Product Types](https://github.com/guardian/manage-frontend/wiki/Product-Types)
 * [`ProductDetail`](https://github.com/guardian/manage-frontend/wiki/ProductDetail)
 
