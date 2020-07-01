@@ -1,1 +1,3 @@
-TODO
+'Account Overview' represents the culmination of heaps of work to move away from product oriented structure tabs (membership, contributions & subscriptions) which created lots of confusion (as our product set is complex and customers often remark that they don't know what product they have or indeed want to have) - towards a 'task' oriented model (with 'Billing' and `Delivery` tabs coming soon).
+
+Account Overview is intended to be 
