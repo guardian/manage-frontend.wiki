@@ -12,6 +12,6 @@ You will notice lots of looping over `ProductType`s, typically to produce the ro
 This file exports...
 * **`BrowserUser`** - brings together `User` from above and [`AnalyticsTracker`](https://github.com/guardian/manage-frontend/wiki/Ophan-&-GA-Tracking). It's used in `user.ts` which is loaded in `app/client/user.ts` where the [client-side React hydration after SSR](https://github.com/guardian/manage-frontend/wiki/Server-side-rendering) takes place.
 
-* **`ServerUser`** - takes in a `url` param (see [wiki/Server-side-routing](https://github.com/guardian/manage-frontend/wiki/Server-side-routing)) and wraps the `User` component in a `ServerLocation` which facilitates [wiki/Server-side-rendering](https://github.com/guardian/manage-frontend/wiki/Server-side-rendering).
-
 Note that we don't have a 'not found' page and instead just redirect back to the root (`/`) - and the root hosts [Account Overview](https://github.com/guardian/manage-frontend/wiki/Account-Overview).
+
+* **`ServerUser`** - takes in a `url` param (see [wiki/Server-side-routing](https://github.com/guardian/manage-frontend/wiki/Server-side-routing)) and wraps the `User` component in a `ServerLocation` which facilitates [wiki/Server-side-rendering](https://github.com/guardian/manage-frontend/wiki/Server-side-rendering).
