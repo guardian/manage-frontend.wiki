@@ -3,7 +3,7 @@ For local development (and `CODE`) new contributions and subscriptions can be cr
 * if you dont need to get emails then you can use `meaningfulname@gu.com` (as `@gu.com` is an email black-hole)
 ...where `meaningfulname` refers to the purpose of the account (e.g. `gw_fix`)
 
-Note that DEV & CODE identity use the same DB, so you can sign-in with the same creds (in fact under normal circumstances local nginx is configured to proxy CODE `identity-frontend` onto `profile.thegulocal.com` for sign-in etc.).
+Note that DEV & CODE identity use the same DB, so you can sign-in with the same creds (in fact under normal circumstances local nginx is configured to proxy CODE `identity-frontend` onto `profile.thegulocal.com` for sign-in etc. - see [README](https://github.com/guardian/manage-frontend/blob/master/README.md) and [pull/439](https://github.com/guardian/manage-frontend/pull/439)).
 
 ### `test-user`s
 _Also see [/support-frontend/wiki/Test-users](/guardian/support-frontend/wiki/Test-users)._
