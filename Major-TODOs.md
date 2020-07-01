@@ -14,7 +14,10 @@ Whilst we have some very basic Jest snapshot testing of top-level components, we
 The main challenge would be to have some canned `members-data-api` responses to feed lots of higher level components to ensure such a solution would be comprehensive enough to catch regressions. This could be used for local development too and would mean instant responses (can be quite painful right now with lots of subs - as DEV/CODE `members-data-api` is quite slow - because Zuora is slow) we could build up quite a suite of canned responses to exemplify the multitude of product scenarios and subscription states that `manage-frontend` supports.
 
 ## Sentry audit
-TODO
+Whilst we use Sentry ([client-side](https://github.com/guardian/manage-frontend/wiki/Client-side-Sentry) and [server-side](https://github.com/guardian/manage-frontend/wiki/Server-side-Sentry)) for catching errors introduced by PRs, it's high time we do a bit of an audit of all outstanding issues in both Sentry projects, to either...
+* fix the problems (there will no doubt be some genuine issues)
+* change the error handling such that it's captured more gracefully
+* if it's truly out of our control (network issues on their device for example) then mark as 'Ignore' in Sentry UI (probably also be worth exploring the settings in Sentry UI [needs admin] to see if there's any 'known error'/AI magic to dismiss any noise automatically).
 
 ## display one-off contributions (mention `members-data-api` changes required)
 TODO
