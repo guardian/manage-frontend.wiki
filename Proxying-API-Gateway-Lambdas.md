@@ -9,7 +9,7 @@ Following [guardian/manage-frontend/pull/351](https://github.com/guardian/manage
 As with all AJAX calls made by the client, we proxy services (see [wiki/Server-side-Proxying](/guardian/manage-frontend/wiki/Server-side-Proxying) for general rationale), and in this case...
 * adds the `x-api-key` header using the retrieved API keys (see above)
 * adds the `x-identity-id` header using the value which came from IDAPI (see [wiki/IDAPI-Integration](https://github.com/guardian/manage-frontend/wiki/IDAPI-Integration))
-* selects the `host` for the right STAGE instance of the API Gateway Lambda, based on the `X-Gu-Membership-Test-User` sent from the client to the Node backend and denotes whether the user is a [`test-user`](https://github.com/guardian/manage-frontend/wiki/test-users)
+* selects the `host` for the right STAGE instance of the API Gateway Lambda, based on the `X-Gu-Membership-Test-User` header sent from the client to the Node backend and denotes whether the user is a [`test-user`](https://github.com/guardian/manage-frontend/wiki/test-users)
 
   | Stage of `manage-frontend` | normal mode | test user mode |
   | --- | --- | --- |
