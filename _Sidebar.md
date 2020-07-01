@@ -4,7 +4,7 @@
 
 [HOW TOs](https://github.com/guardian/manage-frontend/wiki/HOW-TOs)
 
-[Major TODOs](https://github.com/guardian/manage-frontend/wiki/Major-TODOs)
+[**Major TODOs**](https://github.com/guardian/manage-frontend/wiki/Major-TODOs)
 
 [test-users](https://github.com/guardian/manage-frontend/wiki/test-users)
 
