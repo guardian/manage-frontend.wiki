@@ -15,25 +15,58 @@ Whilst we have some very basic Jest snapshot testing of top-level components, we
 The main challenge would be to have some canned `members-data-api` responses to feed lots of higher level components to ensure such a solution would be comprehensive enough to catch regressions. This could be used for local development too and would mean instant responses (can be quite painful right now with lots of subs - as DEV/CODE `members-data-api` is quite slow - because Zuora is slow) we could build up quite a suite of canned responses to exemplify the multitude of product scenarios and subscription states that `manage-frontend` supports.
 
 ### Sentry audit
-### display one-off contributions (mention `members-data-api` changes required)
-### migrate from [`node-riffraff-artefact`](https://github.com/guardian/node-riffraff-artefact) to [`node-riffraff-artifact`](https://github.com/guardian/node-riffraff-artifact)
-### Migrate the `fulfilment-date-calculator` integration into `members-data-api`
-### Replace replica of dotcom footer (which is probably out of date) with a design systems component (and ideally the same 'skinnier' footer like that in `support-frontend`.
-### Address overhaul
-### payment method switching (by consolidating payment methods, like the existing-payment-options endpoint, and offering a tick list of subs to change)
-### alarms based on metrics dashboard (e.g. no payment updates in the last hour) - see [Server-side Logging & Metrics](https://github.com/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics)
-### payment method re-use for subs
+TODO
 
+### display one-off contributions (mention `members-data-api` changes required)
+TODO
+
+### migrate from [`node-riffraff-artefact`](https://github.com/guardian/node-riffraff-artefact) to [`node-riffraff-artifact`](https://github.com/guardian/node-riffraff-artifact)
+TODO
+
+### Migrate the `fulfilment-date-calculator` integration into `members-data-api`
+TODO
+
+### Replace replica of dotcom footer (which is probably out of date) with a design systems component (and ideally the same 'skinnier' footer like that in `support-frontend`.
+TODO
+
+### Address overhaul
+TODO
+
+### payment method switching (by consolidating payment methods, like the existing-payment-options endpoint, and offering a tick list of subs to change)
+TODO
+
+### alarms based on metrics dashboard (e.g. no payment updates in the last hour) - see [Server-side Logging & Metrics](https://github.com/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics)
+TODO
+
+### payment method re-use for subs
+TODO
 
 ### GW renewals (proper)
+TODO
+
 ### identity sign-in flow for LastName/SubID (so `/manage` on subs platform can be fully retired) with nice linking mechanism
+TODO
+
 ### json validation against TS types
+TODO
+
 ### security audit (notably content security policy)
+TODO
+
 ### Robots.txt
+TODO
+
 ### `<noscript` tag (since manage is all JS)
+TODO
+
 ### unsupported browser banner (mention previous attempt)
+TODO
+
 ### bundle size review (purge things, plus code splitting and lazy loading)
+TODO
+
 ### Increase test coverage (and move to more genuine coverage rather than snapshot testing)
+TODO
 
 ### overhaul `test-users` across RR (to become Identity feature)
 Although not purely a `manage-frontend` TODO, this would simplify how `test-users` work in manage (see [wiki/test-users](https://github.com/guardian/manage-frontend/wiki/test-users)) by not having to rely on the `X-Gu-Membership-Test-User` header from `members-data-api` to then send on to other APIs.
