@@ -1,5 +1,3 @@
-TODO
-
 ### Add a new product type
 _First refer to [wiki/Product-Types](https://github.com/guardian/manage-frontend/wiki/Product-Types) for an understanding of the 'Product Types' concept in `manage-frontend`._
 
