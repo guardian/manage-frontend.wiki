@@ -20,7 +20,9 @@ Whilst we use Sentry ([client-side](https://github.com/guardian/manage-frontend/
 * if it's truly out of our control (network issues on their device for example) then mark as 'Ignore' in Sentry UI (probably also be worth exploring the settings in Sentry UI [needs admin] to see if there's any 'known error'/AI magic to dismiss any noise automatically).
 
 ## display one-off contributions (mention `members-data-api` changes required)
-TODO
+Right now we only display recurring contributions (as they come from Zuora via `members-data-api`) whereas single contributions need to be obtained from the `contribution-store` - fortunately `members-data-api` already has integration for this (primarily via https://github.com/guardian/members-data-api/pull/388) for the purposes of recognising one-off contributors on the main website - however in order to display the required detail in MMA would need a new `members-data-api` endpoint. 
+
+This feature exists in the current designs but has yet to be prioritised, presumably because the user can't actually 'manage' anything about the contribution(s) as they're, well, 'one-off'. Once implemented though it will be better UX as well as providing a quick way for customers to contribute again, or better yet start a recurring contribution.
 
 ## migrate from [`node-riffraff-artefact`](https://github.com/guardian/node-riffraff-artefact) to [`node-riffraff-artifact`](https://github.com/guardian/node-riffraff-artifact)
 TODO
