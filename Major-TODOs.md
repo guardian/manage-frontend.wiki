@@ -31,7 +31,7 @@ TODO
 ## Address overhaul
 TODO
 
-### payment method switching (by consolidating payment methods, like the existing-payment-options endpoint, and offering a tick list of subs to change)
+## payment method switching (by consolidating payment methods, like the existing-payment-options endpoint, and offering a tick list of subs to change)
 TODO
 
 ## alarms based on metrics dashboard (e.g. no payment updates in the last hour) - see [Server-side Logging & Metrics](https://github.com/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics)
