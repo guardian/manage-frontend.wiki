@@ -1,6 +1,5 @@
 Beyond the [TODOs in the code](https://github.com/guardian/manage-frontend/search?q=TODO) there are some grander TODOs that ought to be addressed, so below are some notes on each (context, rationale and some ideas for implementation)...
 
-# TODO (write proper sections for)
 ### Replace custom 'consent banner' with that from CMP library
 Currently (see [wiki/Cookie-Consent-Banner](https://github.com/guardian/manage-frontend/wiki/Cookie-Consent-Banner)) we have a custom implementation of the basic 'consent banner' (as all sub-domains did at the time) however things have moved on and much more is required of the consent banner. Fortunately the wonderful **[@ripecosta](https://github.com/ripecosta)** and **[@GHaberis](https://github.com/GHaberis)** developed a re-usable npm package for the consent banner ([@guardian/consent-management-platform](https://www.npmjs.com/package/@guardian/consent-management-platform)) which is already being adopted by other sub-domains (e.g. [support-frontend/pull/2569](https://github.com/guardian/support-frontend/pull/2569)). 
 
