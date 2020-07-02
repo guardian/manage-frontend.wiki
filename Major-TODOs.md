@@ -30,8 +30,12 @@ This feature exists in the current designs but has yet to be prioritised, presum
 ## Migrate the `fulfilment-date-calculator` integration into `members-data-api`
 `manage-frontend` reads the S3 files produced by [`fulfilment-date-calculator` ](https://github.com/guardian/support-service-lambdas/tree/master/handlers/fulfilment-date-calculator) in order to display expected dates that delivery address changes will become effective (see [wiki/Delivery-Address-Update-Flow](https://github.com/guardian/manage-frontend/wiki/Delivery-Address-Update-Flow)). These dates are spliced into the `members-data-api` response on the Node backend before it makes it to the client (see [wiki/Proxying-members-data-api](https://github.com/guardian/manage-frontend/wiki/Proxying-members-data-api)), really this should just be done in `members-data-api` - can't recall why we did it in manage in the first place (probably for speed/ease).
 
-## Replace replica of dotcom footer (which is probably out of date) with a design systems component (and ideally the same 'skinnier' footer like that in `support-frontend`.
+## Replace replica of dotcom footer with a design systems component 
+In the beginning we were asked to replicate the footer on the main website, for consistency as we migrated functionality which is probably out of date) (and ideally the same 'skinnier' footer like that in `support-frontend`)
+
+## Move prettier config to a config file (for consistency)
 TODO
+https://prettier.io/docs/en/configuration.html
 
 ## Address overhaul
 TODO
@@ -76,11 +80,11 @@ TODO
 Although not purely a `manage-frontend` TODO, this would simplify how `test-users` work in manage (see [wiki/test-users](https://github.com/guardian/manage-frontend/wiki/test-users)) by not having to rely on the `X-Gu-Membership-Test-User` header from `members-data-api` to then send on to other APIs.
 
 It would be much better if we abandoned the whole 48hour special strings (that can be produced on the `/test-user` endpoints of our acquisitions platforms) which require library dependencies on so many of our systems and are a constant source of confusion for many people. Instead if Identity team...
-* added a boolean test-user column in there DB
+* added a boolean test-user column in their DB
 * exposed it via a flag in their IDAPI endpoints (notably for manage the `/auth/redirect` endpoint - see [wiki/Identity-Integration](https://github.com/guardian/manage-frontend/wiki/Identity-Integration))
 * provided either an alternate sign-in flow or a URL param on the current flow to set this flag on the user
 
-Furthermore the 48hour thing is fairly pointless since the identity accounts don't get deleted after the 48hours expire, they simply make the systems silently flip back from pointing to UAT Zuora/Salesforce to the normal environment for the Stage. 
+Furthermore, the 48hour thing is fairly pointless since the identity accounts don't get deleted after the 48hours expire, they simply make the systems silently flip back from pointing to UAT Zuora/Salesforce to the normal environment for the Stage. 
 
 ## Replace all React class-based components with hooks-based functional components
-Currently there's a mix of the two approaches (typically newer things are hooks-based) but there's probably some gains to made by making them consistently hooks-based functional components. One should proceed with caution though and do some diligent manual regression testing in such refactors as there are some subtle differences in how the lifecycle works.
+Currently, there's a mix of the two approaches (typically newer things are hooks-based) but there's probably some gains to made by making them consistently hooks-based functional components. One should **proceed with caution** though and do some diligent manual regression testing in such refactors as there are some subtle differences in how the lifecycle works (for example `setState` has overloads, one of which was used in the card update flow but when migrated to the simpler hooks a race condition was introduced [just in DEV/CODE] - see [pull/450#discussion_r448919898](https://github.com/guardian/manage-frontend/pull/450#discussion_r448919898))
