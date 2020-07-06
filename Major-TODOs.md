@@ -47,8 +47,12 @@ The [fulfilment-lambdas](https://github.com/guardian/fulfilment-lambdas) will ne
 ## payment method switching (by consolidating payment methods, like the existing-payment-options endpoint, and offering a tick list of subs to change)
 TODO
 
-## alarms based on metrics dashboard (e.g. no payment updates in the last hour) - see [Server-side Logging & Metrics](https://github.com/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics)
-TODO
+## critical paths alarms (e.g. no payment updates in the last hour)
+As per [Server-side Logging & Metrics](https://github.com/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics) we have metrics on all of our critical paths (and more) so it would be wise to add some alarm thresholds on these, such as 'no payment updates in the last hour'.
+
+One could use the CloudWatch dashboard (called `manage-frontend`) to work out what the different thresholds would be.
+
+This will help us catch/understand outages in the systems we depend on, but also to catch any regressions in `manage-frontend` (or indeed any of our other systems).
 
 ## payment method re-use for subs
 TODO
