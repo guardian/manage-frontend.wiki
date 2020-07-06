@@ -58,8 +58,8 @@ TODO
 ## json validation against TS types
 TODO
 
-## security audit (notably content security policy)
-TODO
+## security audit
+TODO (notably content security policy & CSRF)
 
 ## Robots.txt
 TODO
