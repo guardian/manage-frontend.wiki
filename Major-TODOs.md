@@ -37,7 +37,7 @@ In the beginning we were asked to replicate the footer on the main website, for 
 TODO
 https://prettier.io/docs/en/configuration.html
 
-## Address overhaul
+## Delivery Address overhaul
 TODO
 
 ## payment method switching (by consolidating payment methods, like the existing-payment-options endpoint, and offering a tick list of subs to change)
