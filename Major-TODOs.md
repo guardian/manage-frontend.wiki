@@ -38,7 +38,11 @@ TODO
 https://prettier.io/docs/en/configuration.html
 
 ## Delivery Address overhaul
-TODO
+Although not purely a `manage-frontend` TODO, the [wiki/Delivery-Address-Update-Flow](https://github.com/guardian/manage-frontend/wiki/Delivery-Address-Update-Flow) is more complicated as a result, due to the fact that Delivery Addresses are poorly modelled - they're on the Salesforce contact which means subs can't go to different delivery addresses - which means we need convoluted UI to explain this customer (among other issues).
+
+This is a big piece of work, but delivery addresses should be moved to their own entity (most likely a new object in Salesforce, which is then linked to the 'Contact' and the 'SF Subscription'), which for MMA would facilitate the more intuitive idea of an 'Address Book' where given an address, users could simply tick the subscriptions they'd like it to be used for. Right now we don't support self-service delivery updates for customers with multiple contact IDs on their subs (which most notably occurs for gift subs).
+
+The [fulfilment-lambdas](https://github.com/guardian/fulfilment-lambdas) will need to be updated as part of this work, but there's already a proposal to fully rewrite that, see [adr/simplified_architecture.md](https://github.com/guardian/fulfilment-lambdas/blob/master/adr/simplified_architecture.md).
 
 ## payment method switching (by consolidating payment methods, like the existing-payment-options endpoint, and offering a tick list of subs to change)
 TODO
@@ -62,7 +66,7 @@ TODO
 TODO (notably content security policy & CSRF)
 
 ## Robots.txt
-TODO
+TODO (could do this via Fastly)
 
 ## `<noscript` tag (since manage is all JS)
 TODO
