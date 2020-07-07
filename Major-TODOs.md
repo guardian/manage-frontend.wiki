@@ -36,7 +36,7 @@ In the beginning we were asked to replicate the footer on the main website, for 
 ## Move `prettier` config to a config file (for consistency)
 Currently, we run [`pretty-quick --staged`](https://www.npmjs.com/package/pretty-quick) as one of the git pre-commit hooks to ensure all **changed** code is run through `prettier` before making it into VCS. However, we don't have the `prettier` rules explicitly codified anywhere, and so presumably it uses the default values of  [`pretty-quick`](https://www.npmjs.com/package/pretty-quick). This becomes annoying when using `prettier` extensions in IDEs as they use the default rules of `prettier` which are slightly different. 
 
-So we should somehow extract the default rules of [`pretty-quick`](https://www.npmjs.com/package/pretty-quick) and codify into a [config file](https://`prettier`.io/docs/en/configuration.html) (e.g. `.`prettier`rc`) which can be used by both `pretty-quick` AND `prettier` IDE extensions/plugins.
+So we should somehow extract the default rules of [`pretty-quick`](https://www.npmjs.com/package/pretty-quick) and codify into a [config file](https://`prettier`.io/docs/en/configuration.html) (e.g. `.prettierrc`) which can be used by both `pretty-quick` AND `prettier` IDE extensions/plugins.
 
 
 ## Delivery Address overhaul
