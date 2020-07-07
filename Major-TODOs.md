@@ -72,7 +72,7 @@ TODO (notably content security policy & CSRF)
 ## Robots.txt
 TODO (could do this via Fastly)
 
-## `<noscript` tag (since manage is all JS)
+## `<noscript>` tag (since manage is all JS)
 TODO
 
 ## unsupported browser banner (mention previous attempt)
