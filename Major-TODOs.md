@@ -33,9 +33,11 @@ This feature exists in the current designs but has yet to be prioritised, presum
 ## Replace replica of dotcom footer with a design systems component 
 In the beginning we were asked to replicate the footer on the main website, for consistency as we migrated functionality into `manage-frontend` from various places. However it has since had little attention and so is probably out of date. Conversations have been had about making it a design systems component but no firm plan is in place. I would advocate that we diverge from dotcom (as there's to much on there for MMA needs) and converge on a 'skinnier' footer like that in `support-frontend` - making it part of the RR layer of Design Systems. That said, back in previous re-brands where a skinner footer was posed, there was push-back from design - but worth raising again (to move code/complexity out of manage 🙂 ).
 
-## Move prettier config to a config file (for consistency)
-TODO
-https://prettier.io/docs/en/configuration.html
+## Move `prettier` config to a config file (for consistency)
+Currently, we run [`pretty-quick --staged`](https://www.npmjs.com/package/pretty-quick) as one of the git pre-commit hooks to ensure all **changed** code is run through `prettier` before making it into VCS. However, we don't have the `prettier` rules explicitly codified anywhere, and so presumably it uses the default values of  [`pretty-quick`](https://www.npmjs.com/package/pretty-quick). This becomes annoying when using `prettier` extensions in IDEs as they use the default rules of `prettier` which are slightly different. 
+
+So we should somehow extract the default rules of [`pretty-quick`](https://www.npmjs.com/package/pretty-quick) and codify into a [config file](https://`prettier`.io/docs/en/configuration.html) (e.g. `.`prettier`rc`) which can be used by both `pretty-quick` AND `prettier` IDE extensions/plugins.
+
 
 ## Delivery Address overhaul
 Although not purely a `manage-frontend` TODO, the [wiki/Delivery-Address-Update-Flow](https://github.com/guardian/manage-frontend/wiki/Delivery-Address-Update-Flow) is more complicated as a result, due to the fact that Delivery Addresses are poorly modelled - they're on the Salesforce contact which means subs can't go to different delivery addresses - which means we need convoluted UI to explain this customer (among other issues).
@@ -50,15 +52,15 @@ TODO
 ## critical paths alarms (e.g. no payment updates in the last hour)
 As per [Server-side Logging & Metrics](https://github.com/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics) we have metrics on all of our critical paths (and more) so it would be wise to add some alarm thresholds on these, such as 'no payment updates in the last hour'.
 
-One could use the CloudWatch dashboard (called `manage-frontend`) to work out what the different thresholds would be.
-
+One could use the CloudWatch dashboard (called `manage-frontend`) to work out what the different thresholds would be. 
+ 
 This will help us catch/understand outages in the systems we depend on, but also to catch any regressions in `manage-frontend` (or indeed any of our other systems).
 
 ## payment method re-use for subs
-TODO
+TODO (https://github.com/guardian/support-frontend/wiki/Payment-Method-Re-use)
 
 ## GW renewals (proper)
-TODO
+TODO (https://github.com/guardian/support-frontend/wiki/Payment-Method-Re-use
 
 ## identity sign-in flow for LastName/SubID (so `/manage` on subs platform can be fully retired) with nice linking mechanism
 TODO
