@@ -46,8 +46,14 @@ This is a big piece of work, but delivery addresses should be moved to their own
 
 The [fulfilment-lambdas](https://github.com/guardian/fulfilment-lambdas) will need to be updated as part of this work, but there's already a proposal to fully rewrite that, see [adr/simplified_architecture.md](https://github.com/guardian/fulfilment-lambdas/blob/master/adr/simplified_architecture.md).
 
-## payment method switching (by consolidating payment methods, like the existing-payment-options endpoint, and offering a tick list of subs to change)
-TODO
+## payment method consolidation and switching
+We've long wanted to offer the ability for customers to switch payment method themselves (in fact there's a hidden payment method switching section in the [Payment Update Flow](https://github.com/guardian/manage-frontend/wiki/Payment-Update-Flow) as a placeholder) and the re-design defines a nice tick box approach for changing payment methods as well as the concept of a 'wallet' (like virtually all online ecommerce platforms).
+
+To get there...
+ - `members-data-api` would need to always serve the correct stripe public key for each sub (currently it's only present if the customer is already using card to pay)
+ - we'd probably need an additional endpoint in members-data-api which groups the _duplicate_ payment methods across a customers subs, very similar to the [/user-attributes/me/existing-payment-options](https://github.com/guardian/members-data-api/pull/376) endpoint, to facilitate the 'wallet' idea
+ - the current payment method update endpoints would need to first ensure that the billing accounts get put in the right state (updating the 'Payment Gateway' etc.) but also that they take a list of sub IDs to apply the new payment method onto, to facilitate the tick-boxes in the [Payment Update Flow](https://github.com/guardian/manage-frontend/wiki/Payment-Update-Flow) (it's possible to use the same Stripe tokens on multiple billing accounts, however the GoCardless mandates will need to be 'cloned' to ensure they appear separately in customers online banking etc, see [support-frontend/wiki/Payment-Method-Re-use](https://github.com/guardian/support-frontend/wiki/Payment-Method-Re-use))
+
 
 ## critical paths alarms (e.g. no payment updates in the last hour)
 As per [Server-side Logging & Metrics](https://github.com/guardian/manage-frontend/wiki/Server-side-Logging-&-Metrics) we have metrics on all of our critical paths (and more) so it would be wise to add some alarm thresholds on these, such as 'no payment updates in the last hour'.
