@@ -15,4 +15,4 @@ We have a project in Fastly for CODE too, which can be used to test configuratio
 #### Caching
 As MMA displays sensitive information, only static assets are cached (both in Fastly and in application itself via the `Cache-Control` header).
 
-As hinted at above, in [#43](https://github.com/guardian/manage-frontend/pull/43), [#138](https://github.com/guardian/manage-frontend/pull/138), [#140](https://github.com/guardian/manage-frontend/pull/140) we learnt the hard way to set the `Cache-Control` header, which is set on all requests and then overridden for the static assets (see [#183](https://github.com/guardian/manage-frontend/pull/183)).
+As hinted at above, in [#43](https://github.com/guardian/manage-frontend/pull/43), [#138](https://github.com/guardian/manage-frontend/pull/138), [#140](https://github.com/guardian/manage-frontend/pull/140) we learnt the hard way to set the `Cache-Control` header, which is set to `"private, no-cache, no-store, must-revalidate, max-age=0"` ALL responses but overridden for the static assets (see [#183](https://github.com/guardian/manage-frontend/pull/183)).
