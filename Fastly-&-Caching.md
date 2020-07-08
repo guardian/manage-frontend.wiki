@@ -3,6 +3,7 @@ Like many of the frontend platforms at the G we use Fastly CDN.
 We don't have complicated VCL and so everything has been done via Fastly UI, that said version controlling the generated VCL alongside our code wouldn't be a bad idea (we of course have version control via the Fastly UI). Notable things are...
 * Healthcheck configured (`/_healthcheck` must be 200, checked every 60 seconds)
 * Force TLS and enable HSTS
+* Sets geolocation `set-cookie` headers for all PROD and CODE traffic (VCL snippet)
 * **Force PASS (no caching) on all `/api/*` endpoints** (as a fallback for [#43](https://github.com/guardian/manage-frontend/pull/43), [#138](https://github.com/guardian/manage-frontend/pull/138), [#140](https://github.com/guardian/manage-frontend/pull/140) - learnt the hard way) to avoid any sensitive user responses from being cached - very important)
 
   ![image](https://user-images.githubusercontent.com/19289579/86614810-75822e00-bfab-11ea-9a21-f25c735f79f1.png)
