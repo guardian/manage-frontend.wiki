@@ -12,7 +12,7 @@ We don't have complicated VCL and so everything has been done via Fastly UI, tha
 
 We have a project in Fastly for CODE too, which can be used to test configurations before PROD. Not also that https://manage.code.dev-theguardian.com/ is accessible from anywhere, unlike say https://support.code.dev-theguardian.com/ which is only available from the office IP.
 
-#### Caching
+### Caching
 As MMA displays sensitive information, only static assets are cached (both in Fastly and in application itself via the `Cache-Control` header).
 
 As hinted at above, in [#43](https://github.com/guardian/manage-frontend/pull/43), [#138](https://github.com/guardian/manage-frontend/pull/138), [#140](https://github.com/guardian/manage-frontend/pull/140) we learnt the hard way to set the `Cache-Control` header, which is set to `"private, no-cache, no-store, must-revalidate, max-age=0"` ALL responses but overridden for the static assets (see [#183](https://github.com/guardian/manage-frontend/pull/183)).
