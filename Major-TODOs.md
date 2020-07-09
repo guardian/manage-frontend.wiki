@@ -1,14 +1,15 @@
 Beyond the [TODOs in the code](https://github.com/guardian/manage-frontend/search?q=TODO) there are some grander TODOs that ought to be addressed, so below are some notes on each (context, rationale and some ideas for implementation) _[not in priority order]_...
 
 ## Replace custom 'consent banner' with that from CMP library
+
+_**This has already partially been done in [manage-frontend#455](https://github.com/guardian/manage-frontend/pull/455) (CCPA banner for US users).**_
+
 Currently (see [wiki/Cookie-Consent-Banner](https://github.com/guardian/manage-frontend/wiki/Cookie-Consent-Banner)) we have a custom implementation of the basic 'consent banner' (as all sub-domains did at the time) however things have moved on and much more is required of the consent banner. Fortunately the wonderful **[@ripecosta](https://github.com/ripecosta)** and **[@GHaberis](https://github.com/GHaberis)** developed a re-usable npm package for the consent banner ([@guardian/consent-management-platform](https://www.npmjs.com/package/@guardian/consent-management-platform)) which is already being adopted by other sub-domains (e.g. [support-frontend/pull/2569](https://github.com/guardian/support-frontend/pull/2569)). 
 
 The same ought to be done for manage - please update [wiki/Cookie-Consent-Banner](https://github.com/guardian/manage-frontend/wiki/Cookie-Consent-Banner) once done. Notable things...
 * it's unlikely many people see the consent banner on manage as they will have 'accepted' on the main website already - this could be proved by looking at the impression tracking (Ophan only - search for `trackEventInOphanOnly` in `consentsBanner.tsx` - also see [Ophan/GA tracking](https://github.com/guardian/manage-frontend/wiki/Ophan-&-GA-Tracking))
 * currently the consent banner does not display for the payment flows (achieved using an additional `Router` [in the client-side routing](https://github.com/guardian/manage-frontend/wiki/Client-side-routing#appclientcomponentsusertsx)) to avoid drop-off on our most critical journey (especially as some users will be coming to the payment flows via [payment failure magic link](https://github.com/guardian/manage-frontend/wiki/Payment-Failure-Magic-Links)). **This decision probably needs to be revisited to ensure compliance with necessary regulations.**
 * The [Ophan/GA tracking](https://github.com/guardian/manage-frontend/wiki/Ophan-&-GA-Tracking) will need to be wrapped in the consent check **before** being added to the page etc. 
-
-**This has already partially (CCPA banner for US users) been done in [manage-frontend#455](https://github.com/guardian/manage-frontend/pull/455)**
 
 ## Canned `members-data-api` responses, for both local dev and to facilitate StoryBook & ChromaticQA (visual regression testing)
 Whilst we have some very basic Jest snapshot testing of top-level components, we really could do with a more comprehensive visual regression testing solution. [Storybook](https://storybook.js.org/) and [ChromaticQA](https://www.chromatic.com/) have proved super useful for other teams so it makes total sense to introduce them in `manage-frontend`.
