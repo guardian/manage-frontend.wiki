@@ -8,6 +8,8 @@ The same ought to be done for manage - please update [wiki/Cookie-Consent-Banner
 * currently the consent banner does not display for the payment flows (achieved using an additional `Router` [in the client-side routing](https://github.com/guardian/manage-frontend/wiki/Client-side-routing#appclientcomponentsusertsx)) to avoid drop-off on our most critical journey (especially as some users will be coming to the payment flows via [payment failure magic link](https://github.com/guardian/manage-frontend/wiki/Payment-Failure-Magic-Links)). **This decision probably needs to be revisited to ensure compliance with necessary regulations.**
 * The [Ophan/GA tracking](https://github.com/guardian/manage-frontend/wiki/Ophan-&-GA-Tracking) will need to be wrapped in the consent check **before** being added to the page etc. 
 
+**This has already partially (CCPA banner for US users) been done in [manage-frontend#455](https://github.com/guardian/manage-frontend/pull/455)**
+
 ## Canned `members-data-api` responses, for both local dev and to facilitate StoryBook & ChromaticQA (visual regression testing)
 Whilst we have some very basic Jest snapshot testing of top-level components, we really could do with a more comprehensive visual regression testing solution. [Storybook](https://storybook.js.org/) and [ChromaticQA](https://www.chromatic.com/) have proved super useful for other teams so it makes total sense to introduce them in `manage-frontend`.
 
