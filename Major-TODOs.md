@@ -65,6 +65,9 @@ One could use the CloudWatch dashboard (called `manage-frontend`) to work out wh
  
 This will help us catch/understand outages in the systems we depend on, but also to catch any regressions in `manage-frontend` (or indeed any of our other systems).
 
+## 'Docker'ise everything
+TODO
+
 ## payment method re-use for subs
 TODO (https://github.com/guardian/support-frontend/wiki/Payment-Method-Re-use)
 
