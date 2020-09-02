@@ -47,7 +47,7 @@ Although not purely a `manage-frontend` TODO, the [wiki/Delivery-Address-Update-
 
 This is a big piece of work, but delivery addresses should be moved to their own entity (most likely a new object in Salesforce, which is then linked to the 'Contact' and the 'SF Subscription'), which for MMA would facilitate the more intuitive idea of an 'Address Book' where given an address, users could simply tick the subscriptions they'd like it to be used for. Right now we don't support self-service delivery updates for customers with multiple contact IDs on their subs (which most notably occurs for gift subs).
 
-The [fulfilment-lambdas](https://github.com/guardian/fulfilment-lambdas) will need to be updated as part of this work, but there's already a proposal to fully rewrite that, see [adr/simplified_architecture.md](https://github.com/guardian/fulfilment-lambdas/blob/master/adr/simplified_architecture.md).
+The [fulfilment-lambdas](https://github.com/guardian/fulfilment-lambdas) will need to be updated as part of this work, but there's already a proposal to fully rewrite that, see [fulfilment-lambdas/adr/simplified_architecture.md](https://github.com/guardian/fulfilment-lambdas/blob/master/adr/simplified_architecture.md).
 
 ## payment method consolidation and switching
 We've long wanted to offer the ability for customers to switch payment method themselves (in fact there's a hidden payment method switching section in the [Payment Update Flow](https://github.com/guardian/manage-frontend/wiki/Payment-Update-Flow) as a placeholder) and the re-design defines a nice tick box approach for changing payment methods as well as the concept of a 'wallet' (like virtually all online ecommerce platforms).
