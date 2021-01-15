@@ -34,3 +34,19 @@ We don't have complicated VCL and so everything has been done via Fastly UI, tha
 
 We have a project in Fastly for CODE too, which can be used to test configurations before PROD. Not also that https://manage.code.dev-theguardian.com/ is accessible from anywhere, unlike say https://support.code.dev-theguardian.com/ which is only available from the office IP.
 
+## How to make changes in Fastly?
+
+1. Might be best to make changes to VCL indirectly via UI instead of directly writing VCL code.
+1. First try all changes via CODE service manage.code.dev-theguardian.com
+1. Go to `Configure` tab https://manage.fastly.com/configure
+1. `Switch service` to `manage.code.dev-theguardian.com`
+1. `Edit Configuration` and `Clone`
+1. A `Draft` version should be created, for example
+    ![Draft version](https://user-images.githubusercontent.com/13835317/104740957-79ec8800-5740-11eb-8961-25abbd065fb9.png)
+1. Add informative comment describing the change 
+   ![Comment](https://user-images.githubusercontent.com/13835317/104741084-a43e4580-5740-11eb-83ca-581f85c402d9.png)
+1. Make changes
+1. Double check `Diff versions`
+1. Perhaps link the diff to a PR if possible
+1. After peer review, `Activate`.
+1. Repeat for PROD.
