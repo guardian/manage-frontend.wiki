@@ -16,9 +16,6 @@ Right now we only display recurring contributions (as they come from Zuora via `
 
 This feature exists in the current designs but has yet to be prioritised, presumably because the user can't actually 'manage' anything about the contribution(s) as they're, well, 'one-off'. Once implemented though it will be better UX as well as providing a quick way for customers to contribute again, or better yet start a recurring contribution.
 
-## migrate from [`node-riffraff-artefact`](https://github.com/guardian/node-riffraff-artefact) to [`node-riffraff-artifact`](https://github.com/guardian/node-riffraff-artifact)
-`manage-frontend` still relies on the legacy [`node-riffraff-artefact`](https://github.com/guardian/node-riffraff-artefact) for its riff-raff integration and artifact creation. This really ought to be upgraded to use [`node-riffraff-artifact`](https://github.com/guardian/node-riffraff-artifact) - should be easy enough.
-
 ## Migrate the `fulfilment-date-calculator` integration into `members-data-api`
 `manage-frontend` reads the S3 files produced by [`fulfilment-date-calculator` ](https://github.com/guardian/support-service-lambdas/tree/master/handlers/fulfilment-date-calculator) in order to display expected dates that delivery address changes will become effective (see [wiki/Delivery-Address-Update-Flow](https://github.com/guardian/manage-frontend/wiki/Delivery-Address-Update-Flow)). These dates are spliced into the `members-data-api` response on the Node backend before it makes it to the client (see [wiki/Proxying-members-data-api](https://github.com/guardian/manage-frontend/wiki/Proxying-members-data-api)), really this should just be done in `members-data-api` - can't recall why we did it in manage in the first place (probably for speed/ease).
 
