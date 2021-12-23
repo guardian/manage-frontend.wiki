@@ -14,7 +14,7 @@
 ### Client-side
 * [Overview](/guardian/manage-frontend/wiki/Client-side)
 * [Client-side routing](/guardian/manage-frontend/wiki/Client-side-routing)
-* [`AsyncLoader` and SWR](/guardian/manage-frontend/wiki/AJAX---AsyncLoader)
+* [`AsyncLoader` and SWR](/guardian/manage-frontend/wiki/AsyncLoader-and-SWR)
 * [Geolocation](https://github.com/guardian/manage-frontend/wiki/Geolocation)
 * [Cookie Consent Banner](/guardian/manage-frontend/wiki/Cookie-Consent-Banner)
 * [Sentry](/guardian/manage-frontend/wiki/Client-side-Sentry)
