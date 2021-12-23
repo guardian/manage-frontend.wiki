@@ -20,4 +20,4 @@ After `executePaymentUpdate()` has finished updating records in zuora, the user 
 **Error states**
 **For card**
 
-Incorrect card details and invalid or expired cards will show error messages. [Failure to create a setupIntent](https://github.com/guardian/manage-frontend/blob/main/app/client/components/payment/update/card/stripeCardInputForm.tsx#L223) will replace the card form with a generic error screen. Once all Stripe calls have passed and the Overlay loader is showing, any subsequent errors in our own APIs will re-direct the user to a failure screen.
+Incorrect card details and invalid or expired cards will show error messages provided by Stripe. [Failure to create a setupIntent](https://github.com/guardian/manage-frontend/blob/main/app/client/components/payment/update/card/stripeCardInputForm.tsx#L223) will replace the card form with a generic error screen. Once all Stripe calls have passed and the Overlay loader is showing, any subsequent errors in our own APIs will [re-direct the user to a failure screen](https://github.com/guardian/manage-frontend/blob/main/app/client/components/payment/update/updatePaymentFlow.tsx#L311).
