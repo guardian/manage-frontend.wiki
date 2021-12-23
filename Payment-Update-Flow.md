@@ -15,7 +15,7 @@ _note:_ A button loader is used during Stripe validation (the first 5 steps abov
 1. If the checkbox has been checked by the user, the details are validated via our endpoint ['api/payment/validate/dd'](https://github.com/guardian/manage-frontend/blob/main/app/client/components/payment/update/dd/directDebitInputForm.tsx#L72).
 2. The same `executePaymentUpdate()` as used on the card form is then called.
 
-After `executePaymentUpdate()` has finished updating records in zuora, the user is redirected to the confirmation page.
+After `executePaymentUpdate()` has finished updating records in zuora, [the user is redirected to the confirmation page](https://github.com/guardian/manage-frontend/blob/main/app/client/components/payment/update/updatePaymentFlow.tsx#L305).
 
 **Error states**
 **For card**
