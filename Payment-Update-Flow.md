@@ -1,5 +1,4 @@
 **Upon clicking the 'Update Payment Method' Button**
-
 **For card**
 
 1. [startCardUpdate()](https://github.com/guardian/manage-frontend/blob/main/app/client/components/payment/update/card/stripeCardInputForm.tsx#L122) function is called. 
@@ -9,9 +8,16 @@
 5. The PaymentMethod object is then passed along with the SetupIntents client secret to [stripe.confirmCardSetup()](https://github.com/guardian/manage-frontend/blob/main/app/client/components/payment/update/card/stripeCardInputForm.tsx#L187) to authenticate the user. This allows Zuora to take future payments from this card. All communication to Stripe's API's is now complete and the rest involves storing the new details in Zuora via our own API's.
 6. `executePaymentUpdate()` is called. The PaymentMethod from the SetupIntent is passed to ['api/payment'](https://github.com/guardian/manage-frontend/blob/main/app/client/components/payment/update/updatePaymentFlow.tsx#L253) to store the new card details for the appropriate subscription in Zuora.
 
+_note:_ A button loader is used during Stripe validation (the first 5 steps above). As soon as executePaymentUpdate() is called, the overlay loader shows.
+
 **For direct debit**
 
 1. If the checkbox has been checked by the user, the details are validated via our endpoint ['api/payment/validate/dd'](https://github.com/guardian/manage-frontend/blob/main/app/client/components/payment/update/dd/directDebitInputForm.tsx#L72).
 2. The same `executePaymentUpdate()` as used on the card form is then called.
 
 After `executePaymentUpdate()` has finished updating records in zuora, the user is redirected to the confirmation page.
+
+**Error states**
+**For card**
+
+Incorrect card details and invalid or expired cards will show error messages. [Failure to create a setupIntent](https://github.com/guardian/manage-frontend/blob/main/app/client/components/payment/update/card/stripeCardInputForm.tsx#L223) will replace the card form with a generic error screen. Once all Stripe calls have passed and the Overlay loader is showing, any subsequent errors in our own APIs will re-direct the user to a failure screen.
