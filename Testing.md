@@ -12,3 +12,4 @@ The steps to run these tests correctly are defined in the yml file: https://gith
 ### Cypress tips
 
 - `cy.getByText()` fails if it can't find anything whereas `cy.findByText()` queries the DOM, but won't fail the test if nothing is found. Adding an extra function like `.should('exist')` is therefore necessary.
+- Use `cy.get('@api_call.all').should('have.length', 1);` to determine how many times an endpoint was called during a test run.
