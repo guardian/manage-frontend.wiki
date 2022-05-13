@@ -6,6 +6,10 @@
 - Imported libraries can be mocked with `jest.mock()` or `jest.doMock()` and then passing in the import path like so jest.doMock(“../../Modal”)
 API calls can be mocked by mocking the `global.fetch` function, or by using `cy.intercept()`
 
+## React Testing Library
+
+Some components are wrapped in a [MemoryRouter](https://v5.reactrouter.com/web/api/MemoryRouter) component. This allows us to use hooks from react-router's API such as useLocation and useNavigation.
+
 ## Cypress
 
 End to end testing was added in this PR: https://github.com/guardian/manage-frontend/pull/790. The description of the PR states the benefits of using Cypress and the current state of how we are mocking data and application state.
