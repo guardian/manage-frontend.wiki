@@ -28,6 +28,7 @@
   * [Payment Update Flow](/guardian/manage-frontend/wiki/Payment-Update-Flow)
   * [Cancellation Flow](/guardian/manage-frontend/wiki/Cancellation-Flow)
 * [Identity Tabs](/guardian/manage-frontend/wiki/Identity-Tabs) 
+* [Testing](/guardian/manage-frontend/wiki/Testing) 
 
 ### Server-side
 * [Overview](/guardian/manage-frontend/wiki/Server-side)
