@@ -1,6 +1,6 @@
 ## Cypress
 
-End to end testing was added in this PR: https://github.com/guardian/manage-frontend/pull/790
+End to end testing was added in this PR: https://github.com/guardian/manage-frontend/pull/790. The description of the PR states the benefits of using Cypress and the current state of how we are mocking data and application state.
 
 ### Running Cypress tests via actions and locally
 
