@@ -4,7 +4,7 @@ The productDetail object is used throughout MMA to get information about the cur
 
 [An example productDetail object](https://github.com/guardian/manage-frontend/blob/main/app/client/fixtures/productDetail.ts#L11)
 
-For each route, if the correct productDetail object is not already in the application state, [the MembersDataApiAsyncLoader will fetch it](https://github.com/guardian/manage-frontend/blob/react-router/app/client/components/delivery/records/DeliveryRecordsContainer.tsx#L87).
+On page load, if the correct productDetail object is not already in the application state, [the MembersDataApiAsyncLoader will fetch it](https://github.com/guardian/manage-frontend/blob/react-router/app/client/components/delivery/records/DeliveryRecordsContainer.tsx#L87).
 
 [productDetail objects are set using Context which wraps react-router's Outlet in a Provider](https://github.com/guardian/manage-frontend/blob/react-router/app/client/components/delivery/records/deliveryRecords.tsx#L644)
 
