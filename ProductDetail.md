@@ -1,10 +1,10 @@
 [See react-router's documentation for explanation on the useNavigation hook, useLocation hook and the Outlet component.](https://reactrouter.com/docs/en/v6/getting-started/overview)
 
-The productDetail object is used throughout MMA to get information about the currently viewed product when updating payment details, adding holiday stops, altering delivery addresses, etc.
+The productDetail object is used throughout MMA to get information about the currently viewed product when updating payment details, adding holiday stops, altering delivery addresses, etc. 
 
 [An example productDetail object](https://github.com/guardian/manage-frontend/blob/main/app/client/fixtures/productDetail.ts#L11)
 
-On page load, if the correct productDetail object is not already in the application state, [the MembersDataApiAsyncLoader will fetch it](https://github.com/guardian/manage-frontend/blob/react-router/app/client/components/delivery/records/DeliveryRecordsContainer.tsx#L87).
+When navigating these different journeys (i.e.: updating payment details, adding holiday stops, etc...), if the correct productDetail object is not already in the application state, the MembersDataApiAsyncLoader will fetch it, [example here](https://github.com/guardian/manage-frontend/blob/react-router/app/client/components/delivery/records/DeliveryRecordsContainer.tsx#L87). 
 
 [productDetail objects are set using Context which wraps react-router's Outlet in a Provider](https://github.com/guardian/manage-frontend/blob/react-router/app/client/components/delivery/records/deliveryRecords.tsx#L644)
 
