@@ -1,10 +1,14 @@
 # Testing with Jest, React Testing Library and Cypress
 
 - React Testing Library renders components you provide it within a node environment, whereas Cypress spins up the final compiled app in a production web browser.
-- These libraries don't test application state or unit test functions, they test the resulting DOM by querying it and making sure required HTML elements exist within it.
-- jest.fn() is a wrapper function that lets you see how many times the wrapped function was called, allows you to ‘spy’ on it. The Cypress equivalent of this is `.spy()`
-- Imported libraries can be mocked with `jest.mock()` or `jest.doMock()` and then passing in the import path like so jest.doMock(“../../Modal”)
-API calls can be mocked by mocking the `global.fetch` function, or by using `cy.intercept()`
+
+- These libraries don't test application state or unit test functions, they test the resulting DOM by querying it and making sure required HTML elements exist within it. ** Add link to Kent C. Dodds article on this**
+
+- jest.fn() is a wrapper function for stubbed/mocked functions that gives you access to a number of different API's, allowing you to test how many times the function was called, test the passed parameters, etc... The Cypress equivalent of this is `.spy()`. **Links to good examples here on use cases of both**
+
+- Imported libraries can be mocked with `jest.mock()` or `jest.doMock()` and then passing in the import path like so jest.doMock(“../../Modal”). **Add link to where we're mocking Stripe here**.
+
+API calls can be mocked by mocking the `global.fetch` function, or by using `cy.intercept()`. **Add link to docs and code here**.
 
 ## React Testing Library
 
