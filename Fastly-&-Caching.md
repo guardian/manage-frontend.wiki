@@ -4,6 +4,8 @@ As MMA displays sensitive information, only static assets are cached both in
 * Fastly, and in 
 * application itself via the `Cache-Control` header in `server.ts`. Make sure to put sensitive route **under** `disableCache` middleware call.
 
+As of [this date](https://github.com/guardian/manage-frontend/pull/814), static assets are no longer served from our ECB servers, and rather stored and served from an S3 bucket called `manage-frontend-static`. Rules have been set in Fastly to point to this new bucket. The reason for this change was due to a number of [chunkload errors](https://sentry.io/organizations/the-guardian/issues/3294889504/?environment=theguardian.com&project=1208603&query=is%3Aunresolved), i.e.: the client requesting a javascript file (e.g.: mma.js) and the server returned a 404 error. These 404 errors were happening with each new deployment. During deploy, webpack would generate new javascript bundles, each with a unique ID. These would then replace the old javascript bundles on the server, the client would then request the old javascript bundle which would result in the 404.
+
 Force PASS (do not cache) by default on all routes, unless route is **explicitly** enabled to be cacheable:
 
 ![image](https://user-images.githubusercontent.com/13835317/104719148-f15fee80-5723-11eb-8337-f5125560a01f.png)
