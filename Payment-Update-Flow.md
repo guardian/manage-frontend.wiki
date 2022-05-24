@@ -21,3 +21,26 @@ After `executePaymentUpdate()` has finished updating records in zuora, [the user
 **For card**
 
 Incorrect card details and invalid or expired cards will show error messages provided by Stripe. [Failure to create a setupIntent](https://github.com/guardian/manage-frontend/blob/main/app/client/components/payment/update/card/stripeCardInputForm.tsx#L223) will replace the card form with a generic error screen. Once all Stripe calls have passed and the Overlay loader is showing, any subsequent errors in our own APIs will [re-direct the user to a failure screen](https://github.com/guardian/manage-frontend/blob/main/app/client/components/payment/update/updatePaymentFlow.tsx#L311).
+
+**Exceptions sent to Sentry**
+error.value: "Non-Error exception captured with keys: code, message, type"
+ This exception is due to non-complete StripeElements fields, e.g.: incomplete card number. The response body should look like so: 
+`
+{
+  code: incomplete_cvc, 
+  message: Le code de sécurité de votre carte est incomplet., 
+  type: validation_error
+}
+`
+
+[example in Sentry](https://sentry.io/organizations/the-guardian/issues/3060320667/?project=1208603&query=is%3Aunresolved)
+
+error.value: "Non-Error exception captured with keys: code, doc_url, message, payment_method"
+error.value: "Non-Error exception captured with keys: code, decline_code, doc_url, message"
+ These are due to an error returned from the proper validation check further down the code in the `stripe.createPaymentMethod` function
+error.value:
+
+[example in Sentry](https://sentry.io/organizations/the-guardian/issues/3060944223/?project=1208603&query=is%3Aunresolved)
+
+**Stripe client library and the API endpoints they use under the hood**
+To see which Stripe API endpoints functions like `createPaymentMethod` and `confirmCardSetup` are using under the hood, have a look at the updatePayment tests within the Cypress folder.
