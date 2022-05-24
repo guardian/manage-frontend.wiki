@@ -24,8 +24,8 @@ Incorrect card details and invalid or expired cards will show error messages pro
 
 **Exceptions sent to Sentry**
 
-error.value: "Non-Error exception captured with keys: code, message, type"
- This exception is due to non-complete StripeElements fields, e.g.: incomplete card number. The response body should look like so: 
+error.value: "Non-Error exception captured with keys: code, message, type".  <br/>
+ This exception is due to non-complete StripeElements fields, e.g.: incomplete card number. The response body should look like so: <br/>
 `
 {
   code: incomplete_cvc, 
@@ -36,10 +36,42 @@ error.value: "Non-Error exception captured with keys: code, message, type"
 
 [example in Sentry](https://sentry.io/organizations/the-guardian/issues/3060320667/?project=1208603&query=is%3Aunresolved)
 
-error.value: "Non-Error exception captured with keys: code, doc_url, message, payment_method"
-error.value: "Non-Error exception captured with keys: code, decline_code, doc_url, message"
- These are due to an error returned from the proper validation check further down the code in the `stripe.createPaymentMethod` function
-error.value:
+error.value: "Non-Error exception captured with keys: code, doc_url, message, payment_method" <br/>
+error.value: "Non-Error exception captured with keys: code, decline_code, doc_url, message" <br/>
+ These are due to an error returned from the proper validation check further down the code in the `stripe.createPaymentMethod` function. The response body should look like so: <br/>
+`
+{
+code: [Filtered], 
+doc_url: [Filtered], 
+message: [Filtered], 
+payment_method: {
+billing_details: [Object], 
+card: [Object], 
+created: 1653390336, 
+customer: None, 
+id: pm_0L2vYRItVxyc3Q6nvpOXYxiR, 
+livemode: True, 
+object: payment_method, 
+type: card
+}, 
+setup_intent: {
+cancellation_reason: None, 
+client_secret: [Filtered], 
+created: 1653390334, 
+description: None, 
+id: seti_0L2vYQItVxyc3Q6n98P92Hyi, 
+last_setup_error: [Object], 
+livemode: True, 
+next_action: None, 
+object: setup_intent, 
+payment_method: None, 
+payment_method_types: [Array], 
+status: requires_payment_method, 
+usage: off_session
+}, 
+type: invalid_request_error
+}
+`
 
 [example in Sentry](https://sentry.io/organizations/the-guardian/issues/3060944223/?project=1208603&query=is%3Aunresolved)
 
