@@ -76,4 +76,5 @@ type: invalid_request_error
 [example in Sentry](https://sentry.io/organizations/the-guardian/issues/3060944223/?project=1208603&query=is%3Aunresolved)
 
 **Stripe client library and the API endpoints they use under the hood**
+
 To see which Stripe API endpoints functions like `createPaymentMethod` and `confirmCardSetup` are using under the hood, have a look at the updatePayment tests within the Cypress folder.
