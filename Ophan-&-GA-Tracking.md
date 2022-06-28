@@ -1,4 +1,4 @@
-The `AnalyticsTracker` component in `app/client/components/analytics.tsx` adds the tracking logic to component tree, which uses the Reach Router `Location` component to send [client-side URL changes](https://github.com/guardian/manage-frontend/wiki/Client-side-routing) to BOTH Ophan and GA. 
+The `useAnalytics` component in `app/client/services/useAnalytics.ts` adds the tracking logic to component tree, which uses the React Router `Location` component to send [client-side URL changes](https://github.com/guardian/manage-frontend/wiki/Client-side-routing) to BOTH Ophan and GA. 
 
 Notably the file also exports `trackEvent` and `trackEventInOphanOnly` which are used across the codebase for ad-hoc event tracking. Such tracking takes an object as a parameter with shape...
 ```typescript
