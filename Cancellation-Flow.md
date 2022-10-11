@@ -19,6 +19,13 @@ The above CTAs both link to cancellation flow regardless and then depending on `
 - a `ContactUsToCancel` component which displays contact details (filtered by the properties in the new `selfServiceCancellation` from the API) - see [manage-frontend/pull/444](https://github.com/guardian/manage-frontend/pull/444). User cannot progress from this point, they can only return to account overview.
 
 - OR step '1 of 3' of the self-service cancellation flow, containing...
+
+API calls:
+
+  make API call out to `/cancel/cancellation-date`. See cypress tests for the inputs and response body. The response use is outlined used in point 3.
+
+Components:
+
   - the component specified in `cancellation.startPageBody` of the given `ProductType` (e.g. `membershipCancellationFlowStart.tsx` for `PRODUCT_TYPES.membership`) which typically contains some intro text or in the case of membership for example a list of the benefits the customer will miss if they cancel.
   - the available 'reasons' (as a radio group) with the options specified via `cancellation.reasons` of the given `ProductType` (e.g. `membershipCancellationReasons.tsx` for `PRODUCT_TYPES.membership`) which contains a reason code (used to build the URL for the subsequent steps) but also metadata that can be looked up on the subsequent step(s).
   - and optionally (based `cancellation.startPageOfferEffectiveDateOptions` and whether a `chargedThroughDate` is available) a choice of effective dates for the cancellation ('today' or 'end of billing period'[`chargedThroughDate`]). This choice is conveyed to the subsequent steps via `CancellationPolicyContext` and currently if the customer chooses 'today' they will be put into 'escalated' mode, which means they won't be able to actually complete the cancellation online, but instead a high priority case will be created in Salesforce (see more about that below). 
