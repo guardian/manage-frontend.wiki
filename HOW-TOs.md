@@ -18,4 +18,4 @@ The help centre known issues banner is currently driven off a variable in the `c
 
 _NOTE: The known issues banner used to be driven off of a json file stored in s3._ The main reason for this was the hope that it could be driven off of a CMS system much like the core content of the help centre. This work hasn't been done as of writing this documentation (15th December 2022) but would be a nice feature to add, allowing a non developer to create, edit and delete the content. With this in mind we decided to move the known issues into the client codebase where it can be easily typed and documented but have left the s3 loading functionality in the codebase commented out in the following locations:
 - `client/components/helpCentre/KnownIssues.tsx`
-- `server/routes/api.ts` (the '/known-issues route')
+- `server/routes/api.ts` (the '/known-issues' route)
