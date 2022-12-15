@@ -12,3 +12,5 @@ It should be as simple as updating properties like `friendlyName`, `productTitle
 1. Increase the version in `.nvmrc` (which is relied on locally [assuming you run `nvm use`] AND in the `build-tc` script used in TeamCity CI).
 2. Adjust the `@types/node` devDependency to the same (and you probably want to bump `@types/node-fetch` devDependency and `node-fetch` dependency).
 3. Change the `node_full_version` parameter in https://amigo.gutools.co.uk/recipes/manage-frontend to the same, and click Bake!. Be mindful that any subsequent (manual, continuous or scheduled) deploy to CODE or PROD will pick up this AMI, so be careful and let others know. You'll want to time this close to the release of the Node upgrade PR.
+
+### Adding a known issue banner to the help centre
