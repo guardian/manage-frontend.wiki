@@ -14,3 +14,4 @@ It should be as simple as updating properties like `friendlyName`, `productTitle
 3. Change the `node_full_version` parameter in https://amigo.gutools.co.uk/recipes/manage-frontend to the same, and click Bake!. Be mindful that any subsequent (manual, continuous or scheduled) deploy to CODE or PROD will pick up this AMI, so be careful and let others know. You'll want to time this close to the release of the Node upgrade PR.
 
 ### Adding a known issue banner to the help centre
+The help centre known issues banner is currently driven off a variable in the `client/components/helpCentre/KnownIssues.tsx` component. Leave the const as a blank array if there are no issues to report on or follow the `KnownIssue` or the example comment for an example of the shape of a known issue object and how to add one.
