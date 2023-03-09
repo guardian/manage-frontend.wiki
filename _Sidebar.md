@@ -30,6 +30,7 @@
 * [Identity Tabs](/guardian/manage-frontend/wiki/Identity-Tabs) 
 * [Testing](/guardian/manage-frontend/wiki/Testing) 
 * [A/B tests](/guardian/manage-frontend/wiki/A-B-testing)
+* [Email and Marketing Consents] (/guardian/manage-frontend/wiki/Email-Prefs)
 
 ### Server-side
 * [Overview](/guardian/manage-frontend/wiki/Server-side)
