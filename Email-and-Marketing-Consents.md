@@ -1,0 +1,1 @@
+(describe MMA shows the correct consents for a user)
