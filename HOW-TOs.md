@@ -11,7 +11,7 @@ It should be as simple as updating properties like `friendlyName`, `productTitle
 ### Upgrading Node
 1. Increase the version in `.nvmrc` (which is relied on locally [assuming you run `nvm use`] AND in the `build-tc` script used in TeamCity CI).
 2. Adjust the `@types/node` devDependency to the same (and you probably want to bump `@types/node-fetch` devDependency and `node-fetch` dependency).
-3. Change the `node_full_version` parameter in https://amigo.gutools.co.uk/recipes/manage-frontend to the same, and click Bake!. Be mindful that any subsequent (manual, continuous or scheduled) deploy to CODE or PROD will pick up this AMI, so be careful and let others know. You'll want to time this close to the release of the Node upgrade PR.
+3. Change the AMIGO Recipe in `riff-raff.yaml`.
 
 ### Adding a known issue banner to the help centre
 The help centre known issues banner is currently driven off a variable in the `client/components/helpCentre/HelpCenterPage.tsx` component. Leave the const as a blank array if there are no issues to report on or follow the `KnownIssue` interface or the example comment for an example of the shape of a known issue object and how to add one.
