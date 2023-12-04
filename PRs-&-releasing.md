@@ -1,4 +1,4 @@
-As mentioned in [wiki/Navigating-this-codebase](https://github.com/guardian/manage-frontend/wiki/Navigating-this-codebase) efforts have been made to ensure PR descriptions are detailed, with rationale and screenshots (where appropriate). This makes things much easier to understand when tracing back over the history of the code one might be working on.
+As mentioned in [wiki/Navigating-this-codebase](https://github.com/guardian/manage-frontend/wiki/Navigating-this-codebase) efforts have been made to ensure PR descriptions are detailed, with rationale and screenshots (where appropriate). This makes things much easier to understand when tracing back over the history of the code one might be working on. See main [Guardian recommendations](https://github.com/guardian/recommendations/blob/main/pull-requests.md) on PRs.
 
 ### Releasing
 Manage-frontend is built using GitHub actions. See `.github/workflows/ci.yml` and `script/ci.sh`.
