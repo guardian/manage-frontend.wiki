@@ -6,6 +6,8 @@
 
 [**Major TODOs**](https://github.com/guardian/manage-frontend/wiki/Major-TODOs)
 
+[Application Setup Issues](https://github.com/guardian/manage-frontend/wiki/Application-setup-issues)
+
 ### Core/Shared
 * [test-users](https://github.com/guardian/manage-frontend/wiki/test-users)
 * [Product Types](https://github.com/guardian/manage-frontend/wiki/Product-Types)
