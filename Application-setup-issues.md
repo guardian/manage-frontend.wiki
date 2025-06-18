@@ -1,6 +1,6 @@
-## OAuth Cookies Not Persisting After Callback
+# OAuth Cookies Not Persisting After Callback
 
-# Symptoms:
+## Symptoms:
 
 - After completing the /oauth/callback flow, the expected cookies (GU_ACCESS_TOKEN, GU_ID_TOKEN) are not persisted in the browser.
 - The browser receives a 502 Bad Gateway response from Nginx during or after the callback step.
