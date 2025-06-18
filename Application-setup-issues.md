@@ -6,4 +6,4 @@
 - The browser receives a 502 Bad Gateway response from Nginx during or after the callback step.
 - No visible application error occurs client-side, making the issue hard to trace.
 
-https://github.com/guardian/dev-nginx/blob/main/TROUBLESHOOTING.md#oauth-cookies-not-persisting-after-callback
+[Read here](https://github.com/guardian/dev-nginx/blob/main/TROUBLESHOOTING.md#oauth-cookies-not-persisting-after-callback)
